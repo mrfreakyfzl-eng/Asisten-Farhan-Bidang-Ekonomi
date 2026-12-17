@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T16:36:01.657185+00:00",
+ "diperbarui": "2026-12-17T21:14:12.053719+00:00",
  "sumber": [
   {
    "sumber": "CNBC Indonesia",
@@ -89,7 +89,7 @@
    "sumber": "Google News",
    "url": "https://news.google.com/rss/search?q=kebijakan+ekonomi+OR+regulasi+OR+DPR+anggaran+OR+peraturan+pemerintah+when:2d&hl=id&gl=ID&ceid=ID:id",
    "ok": true,
-   "jumlah": 47
+   "jumlah": 46
   },
   {
    "sumber": "CNBC International",
@@ -106,6 +106,76 @@
  ],
  "berita": [
   {
+   "judul": "Gubernur Andi Sudirman Perkuat Operasi Pasar, 15 Titik Gerakan Pangan Murah Disiapkan Jelang Nataru",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnhpWDg4TzNNS252Ri1hQ3U2eTc3a1N3MVVtb3VIYjBIRXJOUEVrTlJnS0ZzQnFXamhENnNOYTkyeElab2xHNHRmNW9SaTl1akRHWHRocXVDNXNkWFFxUmJrRzY0VjJ5QTFNbno1Qm90bXk5c2dPN291WHZQb0ZvRGRsdnZUWE8za0NLUk1ORVpOTkN2T2FyV1IzY2huMDNVUXVaQWRwakxRcjkyRkd6ZEFwd0hmcUg0MDdoVTVaWC1QT1Z0RkExc1FR?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Pemerintah Provinsi Sulawesi Selatan",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T20:47:21+00:00"
+  },
+  {
+   "judul": "Pengusaha Respons soal Imbauan WFA saat Libur Nataru",
+   "link": "https://www.cnnindonesia.com/ekonomi/20261216180315-92-1439671/pengusaha-respons-soal-imbauan-wfa-saat-libur-nataru",
+   "ringkasan": "Kamar Dagang dan Industri Indonesia menyambut positif imbauan pelaksanaan kerja dari lokasi lain (WFA) selama periode Natal 2026 dan Tahun Baru 2027 (Nataru).",
+   "gambar": "https://akcdn.detik.net.id/visual/2025/12/29/wacana-program-work-from-mall-1766992286176_169.jpeg?w=360&q=90",
+   "sumber": "CNN Indonesia",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T20:45:41+00:00"
+  },
+  {
+   "judul": "Gubernur Al Haris Ungkap 129 Desa Rawan Pangan Jambi, Akses Jalan Jadi Biang Kerok",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ILVdKbWpIOXNwWmx3SG9rd05jWHhKbEtoWWY1ZTVVaWxjWUlEa2daQjMxbm1FX2dCdTAwV2ZPeDAzTFprSUxBOTBYRG12Q2RyRU1EOUU5TmM1Z1haUTJkVF9VcEF6Y1JPd3BreUhDZGREVnVkOElHWFNFWmM?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Sorot Indonesia",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T20:30:57+00:00"
+  },
+  {
+   "judul": "Petani di Babat Supat Muba Diduga Ditembak Orang Tak Dikenal di Rumah, Polisi Selidiki Pelaku dan Motif",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNajduc1RyTEU0QTBTVFNJd2ZDaEpRTjk0dXBCcnd5RXowSjFiWFczcDN4N2RTejVPZnI4UGd5R1lGcHZvVUlKMUl3bE5aMGpnOFpfU2hnM01PWWJXTU1XNlluY0IzaGpCUU9sX2V2aXE3ODZNWGt2b0RXa2N4akNTR2xUZk9NRF9SWThFVDUwcG1JT3BtU2prQ0hRSGxWQWxsTjlYZVg2YlRoTExuLUxURURCZ09lSVRIWW1nXzdiVUM3bmZPbTdlVG9raXJMVDFoblUwcjVGREltc2IzY0RKQ0pvRUwzZw?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Tribratanews Polda Sumsel",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T19:59:18+00:00"
+  },
+  {
+   "judul": "DSI Manfaatkan AI untuk Awasi Ekspor dan Lindungi Nilai Komoditas Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaDV5TzBZeXBNbU5hdG5iS2xTNUZ1SElEUUtZcE1LZkJ6TzVCM0FDX042T0tWUk80bUlNSjRNQzRnU1MzNlV6MmRHVVYwRXRONkU0VVdyN2xCRGFnV0FQX0NXRWlWTVJUSUg2bkpKWnUzY0hzaGhwT2JOa2Q4YnJkcnBjMTFoLU0zRGRpclhMNV96cTZTdUctTllZUGFpVFhtMl95Zjl1WDVaNlE?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Media Nikel Indonesia",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T19:55:25+00:00"
+  },
+  {
+   "judul": "Komisi II DPRD pastikan Keamanan Dana Nasabah Bank Kalsel",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUFdsOHFOWDZKRFFUdFkxZ2g2WDctUnBZY3NrRjczVnNBbEF6d1VpMGtiT3FGSkxFNHRLbEhpZkt1SUlyR2tRb0tiTmNXbmx5dDBxc00wNXREOWxnYS1KYV9PZlpaTHhmaFRGX3pJaGxmWmx1YVdUVDVkVmxIQ0Rtb3dVZERCTk1ENXFUbElxc3ZKWjM5LXc?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "kalselpos",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T19:47:41+00:00"
+  },
+  {
+   "judul": "DSI Perkuat Pengawasan Ekspor Komoditas Strategis, Jaga Nilai Ekonomi Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjNWVlFUeHZBSXcwZXBsUTIwMlZhZ2NTZkdaLVd5UFNsbG14Ung0QnVhWVUxVE9KVHZIbGhqeEdSeldEajNXSmNKdXBtNVRFWVkxeUJoekVWSTdJcDA3QmFxVTFRM3dtbEg1NXlNbUlJdkNIXzVaV0tFRTJrRVV1cjVEeURqMG14QVdxbVRZN2xxdEl6b3M4aGxzazBkYk1fR2lFd2JHMERVYWt0VGk4?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Media Nikel Indonesia",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T19:44:29+00:00"
+  },
+  {
    "judul": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
    "ringkasan": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
@@ -113,7 +183,187 @@
    "sumber": "CNBC International",
    "tema": "moneter",
    "bahasa": "en",
-   "waktu": "2026-12-17T16:27:31+00:00"
+   "waktu": "2026-12-17T19:40:59+00:00"
+  },
+  {
+   "judul": "BRI Salurkan Bantuan Alat dan mesin pertanian melalui Program TJSL untuk Dorong Produktivitas Petani Teluk Bintuni",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSWFBZmxWMHNPRzRCTllQRHJXbDVEck5mMkl1aXRMNXBEZHd3STEzQk1OOHozTUs0aUtIcmd2Vy14YVFDVGVIRUxuNkhiNlJCWDBGN0N5cTE5ZmlkcThFRkx3c1Z3U3poWVpZV0VqaXVHNTZRaURBWnA0N1ZTY0RkaTlJSndRNVAwR1pJLUtWZU1Mb2wyMjJ1SFpaN01rbGpuRjN1dC1jNHZya0RzcVlzQS1LcW9qeG9GcU1GRUpyN25raGthSjktN0dYRkN4Ry1sdDd2aEJ5OXM5eDVLWmNxal9jbw?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Paraparatv.id",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T18:59:06+00:00"
+  },
+  {
+   "judul": "Kemenkum Catat Sepanjang 2026 Ada 474 Gugatan Undang-Undang di MK",
+   "link": "https://www.cnnindonesia.com/nasional/20261217163503-12-1440105/kemenkum-catat-sepanjang-2026-ada-474-gugatan-undang-undang-di-mk",
+   "ringkasan": "Kemenkum mencatat ada lonjakgan uji materi UU di MK pada 2026 ini hingga 66,99 persen dibandingkan jumlah pada 2025 lalu.",
+   "gambar": "https://akcdn.detik.net.id/visual/2023/03/20/sumpah-jabatan-ketua-dan-wakil-hakim-mahkamah-konstitusi-13_169.jpeg?w=360&q=90",
+   "sumber": "CNN Indonesia",
+   "tema": "politik",
+   "bahasa": "id",
+   "waktu": "2026-12-17T18:30:10+00:00"
+  },
+  {
+   "judul": "Pemkot Cilegon Gelar Gerakan Pangan Murah untuk Stabilkan Harga Jelang Idul Fitri",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNGh3NGw5azFDWjFoLWtxSlFmdldNaF9BTFpyM3ZveDQ3azRWV0cxUVpQek1hNlV3aE5pQ2s3WEtMOUhLODNUUHZuVWQ4LWZvVlg1d1lyeGlyaVdldWN2MWw3emoyVnRRZGN1VVdlZ2FYRUdhZEROaXpwVmxXVG5XSzRfcWN0LUJvYjdDN2R6bGFwUnd4UzVqLWVPNHpTTjlCZ3ZwaVhvWUt6SmpqRmRjQXVoNU53cUpmSVdHcUNGdjBzc0xpR0lmbmhGTkJ4dw?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T18:11:45+00:00"
+  },
+  {
+   "judul": "Wali Kota Robinsar Komitmen Tingkatkan Kesejahteraan Petani Cilegon",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlNHYTZxRUFxWktGVjdNMU16azdDSWp3VHNYVFpwWlZZNjB3SUVYWTd5TWZJUFlpMGdyQjl3MFFIVjFnQkc1cGY2MTNHd29vM2pRR1FOZmMyeF9HeW1JTkFzbUhDVTdrNGZmejhxMC11UjdPYWZhTGh3cjEzT3RvX0RqS0tBOGJtYXFVYkE1ZzJhQ2R5dUo4eUZqTmJPVHBrZ0diMy1taG5QNzlhcU5fQmFrWld2OW1yUU0w?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T18:07:08+00:00"
+  },
+  {
+   "judul": "Panen Raya Serentak Bersama Presiden Prabowo, Wali Kota Robinsar Tampung Aspirasi Petani",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbGw4aUVYeTY1emtzY3JXc2Z5QnFTSm1obmJYa2JCX0xaeXAxM2wtYkpPUXdVQXZ5NnVwQjd2cl9UWHVldHBDbzVYcEhHaUR2S3RJZk5WeFY2SndhalQ3MVlDUGpWSFlUQWNjVFdKTF9NU2hOMXFSVkF0REF3b1JxRnZRZ0hRYWlyV2Fvb2daZU9MVmZEQXBRYzZPZUN3dXZaT0F5MHdWc2lVdGRnd04yOUhLUDl2dHluR2ZDWC1fRGxaaGw5U2IwNG9GLUV1LVR6RzQ4ZXdEWQ?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T18:06:50+00:00"
+  },
+  {
+   "judul": "Jelang Nataru, Sonny T. Danaparamita Tekankan Pentingnya Stabilitas Harga dan Ketersediaan Pangan",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU1pBbDBCWEhEN21OaldkS2NUV1pLcC1ySHNFeWRiaG1KaGIyQUplMTNvMzAyVU1LaGROT185c0tEbFJGYzdYM2x1YWhiazhWWmVmdGlaT2F4X19rS0JKRl80ZFBsVy1tMi14SW9jLVRxNHFYSDBRcWZaU0pJajVOVXNzOUxkb0FGOUI5Y2Jwa2tLVFlVd3lCRFFyTU5tYUhqMzhHNjZfeExGZzV4QlphQlMxZkJCdThab1hDY0Ribw?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "IndonesiaPos.co.id",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T18:01:55+00:00"
+  },
+  {
+   "judul": "Jelang Penilaian Mandiri Kota Pangan Aman 2025, Pemkot Cilegon Dikunjungi BPOM Serang",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVpMN2dqZ1BKWEhXQ2xkXzZiSnBJcloycmxHY01hMHZ4dlczZWduRTJGN2pqeXlWSjB6emhxdndPZ3V2bGpoMTRmZ3pVcXFaVnNYelhjTFRYeGVuN2xLZjJ0VDhpbF9Za1ZHWURCbm5DNWc3WFM3dzN2WnRLYWsyTHp4SEp6TUthUXd2ZmFFaTIzZGNxUnpxN0w5MkJIb0xMbERRbVNsTEJWbjdoaU5RVlRFamZSREFIdVVrNzRyYkZvVDR0TmJQbVlOME11bjhKLWpR?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T17:55:11+00:00"
+  },
+  {
+   "judul": "Warga Sumringah, Pasar Murah Diperluas, Setiap Kelurahan Kebagian Suplai Pangan Murah",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaUZDOHhpVjFfWGJ6bTFPQnM2emlfZ0d2NmJlZ1o3V1p6STh2MmpsX2pwenMxTnlsUHh4RUJGMkNyMFNDQk0wOGkxeEdvaTRWRllYZ20yeGp5MWdpYTBSWHdOcDZ3MWo0RlVpYy14WUVPR1RsLW5obDRSMElpX0t6MFJXeTVqZnUxWHVMTU9xanRVTXdIeXdZX3dpMmNhLWhxd3l2NU5kUnlXcXJ6SlkwRU1xdVIzTHptaWR4SGtad1NVd2d5dHhYZjE3MHlXS3JrWWFJ?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T17:53:22+00:00"
+  },
+  {
+   "judul": "Disperindag Cilegon Pastikan Stok Aman, Harga Pangan Tak Melonjak Jelang Puasa",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVmtWVkpMbkdRclBQTkV3V1E2eU5zUm04NzlhQmV4VjJTSnVZT0x3VjlDOFNLUWJwQlFMek5LZWVSaEVjbmlXVVRjNVd5Rk02ekQ3UEV4QzBtdC1PUm1OUG51Y3FWS0lqOWt6LWF6anFiZ0dTdUlaQVZVbVhXN2dyR1dKNkI4M0xMMGg4MGVRZ3FOcWxVZXUyR3pXUlBERXhsYkYteTVlei1UWkh3Zkg5UW9jcHVSR2tTOUxVZ3BfREFZZkk3ZllFLTNzWVNJSkxwc2c?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T17:51:47+00:00"
+  },
+  {
+   "judul": "Sidak Harga Pangan Jelang Ramadhan, Pemkot Cilegon Ingin Pastikan Stok Aman dan Harga Terkendali",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdTcxV3duUVFOR2Ftcmd0dHdrMk5UaU1zRGlmeG9sWDBkdzVWbEJIS0UyUHlWTkZLT2I4NGo0MWxFN28xTzVSYUhwMFNSQlFKV2sxV05wSmxKOGZwTUxuak5yemRUQVB5SFZzY1FsWExXQ01obUZod3NRa3F4T2xMUHJDNWVDNW5CNEQ3LW8zRmUyeWc0NE1lN0dmWGlGbGtSWHlzTGlSZGhiVWlqQ3JQaW9HWXp0NV9ndW1UbHlxeHV4NDltaHNsX0V0cXJuTEl1N3AtN1Q2dU5YWGVuZEhuekdB?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T17:51:30+00:00"
+  },
+  {
+   "judul": "Penyerahan 20 Truk Operasional Koperasi Desa Merah Putih, Dorong Distribusi Pangan dan Stabilitas Harga di Wilayah Cilegon :: Berita Cilegon",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSU4zbm1aNGdVcnNDNzdfX0xod0VRSTVfbWg5TjNBUFM3cGJWYzBSY2J6MmRqb2VlajZpMHVCWjg2VFFEdXNsenJ3ckExdk1VRWdNQWhVVi1sVk5ud0V2QnZpZnBPNTNfUTVsd0VvUEtjYnVOMmJ5eWpwTnJuUDFhOWh2aTJOaUtKeWRMYTM2czBILUs5dXpBLUpkYklUbXVUQjFCUEJVY0FOVW54MF9aQ2lOZ1R0X08tMjNzQk8zTjNoWDA5NHZLaV9tLURzd1hKNjFzbHJQNVRIR0tTeGJlZmVnN1ZKU0tNUTFLaVBJMVJ6Y3JqUXhUZ3JMRzBYNXQ4MEdKbA?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T17:47:25+00:00"
+  },
+  {
+   "judul": "Wakil Wali Kota Cilegon Ikuti Panen Raya dan Pengumuman Swasembada Pangan Bersama Presiden RI",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb1lsZ3pzMTZBSU9aLXdwaUVTQ0FQQTdfcVZLNm5mb2JvcDFUWGc4WHdkNnhDa1ZTMkljY0ZHVmFpdWxzcWJHUzFsY2hvS3JjSG5vT1ZOdjRFWFZ4LTBWNEJwd09LRkNTcmhxWWtfa1FEVkFRdGJ2ZlNFcWk4UXhhV3g1dGpwRzdSTS01RVhQSkV6QlZRcDZ2TEZpYWlaQ1FlZzd0QlhVREZqX0ZIWTZ6VHJmZjRfZ0NxYTY2S2g1dXNNelBwMThYcThIQU92ZWtmaEhzRjRVSG9mWW9UYkE?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T17:47:09+00:00"
+  },
+  {
+   "judul": "Rapat Koordinasi Bantuan Sosial Pangan Bantuan Sembako Kota Cilegon tahun 2021.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVDFEZkNBZ0F4T2czR2FEbmhCS1pPZ1ZHSUlkNFd2RWl2dUd6eGxlVHVEaEt5ZExMb3ZYTy1aY3pBWWFrUHdzYTVvUGItQzdfOEY0VG8yWXVqQ0lVUmdDVG1CUjluMWpxZVdDOVpXd0hvWjZLRkRLZWhwbEpORF9taTVHQVY2djNwLW96ZUxndVdmdnJGeWN4TndWaDExc09wOGVVdU9nSVlEM0RnTi1zeEZSMk8yOGt5MGdRdjY3QnNBbHRxRVE?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T17:44:33+00:00"
+  },
+  {
+   "judul": "Harga Pangan Dipantau Ketat hinga H+7 Lebaran, Disperindag Cilegon Jamin Tak Ada Lonjakan",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQW9mMUV1cG1ReUtXM1lVcU5ialBrYWwtRDNET1lsSU5QOHBsUndvNUg2M0pDdlY3aG1Sc2NqTkVuTU1kM3JoU2RTTDZYNU1UakFFUWlyOTVJMEU2eTFvcUp6aDlRU2VoalFmVjdCNE5OZlhLeDQ0OGozT3M1VVUyTmk3c2R5TmFkeVlZeGdMOFZYWnR1eEhacWtzd3dOdUgzX0pOUThyZVNidlhQSVdvdGVPTkZOOXJMRVpKUklVck1Tb0x1eTNZa0h2VGdycTdSYzBmYTYycEU?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T17:40:27+00:00"
+  },
+  {
+   "judul": "Wapres Baru Hadapi Tantangan Besar Ekonomi Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wS2s3eUR3a3Zfc3l4c0tEdFFVU0VNWjU5WGlJTXNuSWtMb0VRaTdTX2JEZU9yRmxsOWUwSmV0ZTZLeXZEWG1aNmxxR0pfUXRVaklB?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "شبكة تواصل الإخبارية",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T17:10:48+00:00"
+  },
+  {
+   "judul": "Pemkot Cilegon Gandeng Pemkab Lebak, Perkuat Pasokan Beras dan Ketahanan Pangan",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOem9UNFJxYlI2eHE4NTdYN1pURFI5bDZLRmJSTmRfeTdMNVkxVDh4Njl6c0dzaEtYaWdZWmpEUXFLX2Z5bUtDY0hsSEdRVTkyM2VjYWxEU2VwU1FrUlBQa0JoRFU0aTl5aGlkZ3J5Vm43Zk1VZEhZd0NLOUhjYUYyZnBtSDM5aTJicEItNkdGcWNVd3E4SnlBdHNyQVNZOUlwMkpvbFZ4b3hWQ0ZvRjZjNUtROFBvNlJBNFZoNHd2YWNMRzRRaDhpc3Y3MmVhZw?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Cilegon",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T17:03:46+00:00"
+  },
+  {
+   "judul": "Aktivitas Manufaktur Menguat, BI Optimistis Ekonomi Indonesia Terus Bertumbuh",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEt4aFV3UzNrUE8yaGpsejBOb283VWhzUzJoUVU2SVRPdkUwNjBEUTJNd2JhM3NkN2h5Rk5oRUFFaFFTTUNndzNOWF9JWEJvVEZEZGRHVlJndUVkSXpGcEFOYU9VVDh1dTIwVU1raEpkM2pwMTh2Wld6c3dwMy1wV0FvTmF6LW1ycGwxWGZLVG1fY0pWX0t1enpZaV96Q2kxbGxaUFNnYVFvZw?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Pewarta.co",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T16:45:14+00:00"
+  },
+  {
+   "judul": "Jeep Hadirkan Tiga Wrangler Rubicon Bertema Avengers Sambut Pemutaran Film Doomsday",
+   "link": "https://ekonomi.republika.co.id/berita/tq77rj348/jeep-hadirkan-tiga-wrangler-rubicon-bertema-avengers-sambut-pemutaran-film-doomsday",
+   "ringkasan": "JAKARTA — Jeep menghadirkan tiga unit Wrangler Rubicon dengan desain khusus yang terinspirasi dari karakter dan elemen ikonik Marvel dalam rangkaian pemutaran perdana film Marvel Studio Avengers: Doomsday di...",
+   "gambar": "https://static.republika.co.id/uploads/images/detailnews/dari-kiri-jeep-wrangler-4-door-rubicon-captain-america-tribute_261217233636-716.jpeg",
+   "sumber": "Republika Ekonomi",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T16:42:55+00:00"
   },
   {
    "judul": "FID Blok Masela Diminta Paling Lambat Januari 2027",
@@ -136,8 +386,18 @@
    "waktu": "2026-12-17T16:24:18+00:00"
   },
   {
-   "judul": "Kalbar Masuk Lima Lanskap Prioritas Transformasi Kehutanan Nasional, dari Ekonomi Hijau dan Multiusa",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMzdqaUIzdzFLMFllVXhqVzdYVFpTU21aQ2lTY1g3cFpzRlpPS0VMeFVYOGtvSkhXc19DU0x0MEozVVN2aS1laG1FVHZwdG5TRGlXaWVNcVZpMDFWY1I0NGhISlc3RW42dFhsY1h5WXBEdjdwWUJ6YzFVbmR2TGpGTWZjMGN2RGQ0NGUtRUFjM0RwaDhqVU5TQkxNM3dYcTJ1Uy1nQTNXQW5nV1kxNlAxZk1acjBvb2NzZnZHN1paSnR3eXZZTHVpN3lFdjhFa3BidHFPRVhianBZSkJBRml6YjZ0ak0zN1HSAewBQVVfeXFMT1o4TW1HeTI3MnZVYXp0WFl3MnFPVXBZbnlNakcwMkNMZHNLSG1tdmhacUhpaDEwajdJVkYzUkozOVhmTlF5SWFNbDRXSktFRndQaUlEVjk2US15RjVXMm5iTmYxb3hWUzlyTVI3QjJUenU2MURYN2JtY3RiaUh1S0Y0eFFVYkFCX08tU3UtWlRULWdsRHZGaFJ0UU1SNko5b1ZobUN2TGFhcnN0ekJ5UmpYNld6SmdKaWxpdFR1UVE1LUJoZXdRMFV3UGlWN0JkeVZBV0tPUXEwRTZQVmlYZ1Byd0YtVGhyajRxUTE?oc=5",
+   "judul": "Prospek Ekonomi Indonesia 2027: Menavigasi Reformasi Perpajakan dan Ekspansi Modal di Tengah Ketidakpastian Global",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTzNGZjl0RnFVMmpUWkphdGwwUmo0ckozbWplcVlqc1NtN0hQUEdhOU1sUUhSQ1k5c3pHYU1nQjhqQ2g5OHJFWTc1YnA3QUVhNUtkNGpYd2RSUnoxaHRpWGpDbDRDaWRUaTRBRllKem9pck9vQnltX1FUN1BtLWhTaE0xRHdqVTJBR1dRZUFqaWU1UDFKVEVEQmRROXdYRkVWVi1WeFNoZ2dqeFVuVTdQVEIwRkE3WW5JeWEwZnJwLXIzU3I5R01xX2RsMGtLZ3QtMkVuTWdUMA?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Moneter",
+   "tema": "global",
+   "bahasa": "id",
+   "waktu": "2026-12-17T16:24:00+00:00"
+  },
+  {
+   "judul": "Kalbar Masuk Lima Lanskap Prioritas Transformasi Kehutanan Nasional, Ekonomi Hijau dan Multiusaha",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOUxnNDBqb1dIM09Sem5fQjMzV0wxQVdray1pbHFobWFWYTdDa3BYamdZMGJfUFdsckVsSWZKa1BkZTZmWFlJNTZjMjA3NEZ2ajQ0UVl4Z2x2TTFVY3lEZTZidjRVWEtzYWxYZHdiWEVlX0drQ0dmQTB2REVId1pjWDZCZkc0anFDZXJXZWNPN2xsSWNtOWI0X3BNTEhLSlIweFJpbGdpWEx5WVB6MDBCUEljUktETUJKSXBoN0NTZlBGSE52MWIwYm1ra3lpR3hXT3hoWm03X1Zwb0p1S2c0ZVM1UdIB6AFBVV95cUxOUEtDU2xXZXI0bWVpS2tIWUdaQkVtTHRLT2trMENBN01oUmxNX2FTUjVmcm9lUko0b0xjSjFVWkhQay04ZUIxRjc2MUVyQ282NlZZaXRKcTl2MEhEeDVGalgyd2xYU1JQZ2ViVmhXY0ozQ25HWDN6NWpDdk1jTEZZOTZOd2JZX1l4X3Q0Nk5TaUc1Z2FTbktfVTVNbmhwY1pCeTJtT1RDZ3oyUkV3SndKQS1GWWRNZFBOOWlyZDRKbXpKYWg0VXpsSFM3SlFCZlhpMlRqZFpxc0lEUTlUSUw2bUgzcWNMdVZB?oc=5",
    "ringkasan": "",
    "gambar": null,
    "sumber": "Pontianak Post",
@@ -166,11 +426,21 @@
    "waktu": "2026-12-17T16:15:02+00:00"
   },
   {
+   "judul": "Bupati Saidi minta alsintan dongkrak produksi dan kesejahteraan petani Banjar",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZm9lbEU2enI0SHo0dzNVaUJ6b3E2TXhtRElMWnBybHdNOWlNTDNUTEFaODVQampIMGtXaGNPWjY1QkpIYVdncGhVYUx3UDRkdnZQWHJ2YV9IVEtGdE1ZMGIxeWpOVWhzTmFxTEJoWU1kaFp6dzJNUEo4R3YwYnNyaVI3b3JYdWsxZ0NfWUZLaGFBeUxyeUtEdnJ4TFpMaWtKRlh2T2ZybW9MT1kyNVlWT0dEcS0xcHFKV2RfWmNn0gHDAUFVX3lxTE9UUUVFRkIxVmVYeG9UaTNjNEtGX3hsT1p2QVAwZTNITFFDOVNzWkE1MWNEaXRLNkZvLXdxMWYzOHJSUFNvS08tRXU5a1NlQjlCX0hyYWhVdGM3TENyUUtxYzdPWTZCZ3FYSENNS3dib0JOdGN6VC1MUnBILWlUNWN0SkMzUmVMSVdISXdaZWJ4ZTJiS00zNHlZeGdmTUNaZm5IcVN3N21rYWNpcmxYSjAxSXJNYy1lb2pwajJHWVI4S0xCZw?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "ANTARA News Kalsel",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T16:10:48+00:00"
+  },
+  {
    "judul": "Mercy Barends Soroti Ketimpangan Ekonomi Masyarakat Kepulauan – Berita hari ini",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFkyNUNtVlpKN2I2UjNXWDZxNmVVaG1VM09yRU5wVVhhcWJsMGtqN1pKYXBkQVZTOHpRc3BfbEs0YUJvVHNQaXhqckJ5UHdKMzEwa0ZiRmhuTDVFZFEzSjNqTHVYaTN2UVkwbWo0M2xKMkp4NnUxcGI2QWN0TmhDMlpESU1qd3JvVnNoc3ZB?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "penanews.co.id",
+   "sumber": "Banda Aceh",
    "tema": "politik",
    "bahasa": "id",
    "waktu": "2026-12-17T16:03:15+00:00"
@@ -186,6 +456,16 @@
    "waktu": "2026-12-17T16:02:00+00:00"
   },
   {
+   "judul": "BI-Rate Naik Jadi 6,25%, Langkah Perkuat Stabilitas dan Dukung Pertumbuhan Ekonomi - Kabarindo.com",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTkZPcGtzTzF0eXg2Y0dJeWJyVUdpVUNXR2lWTFl5Q1AzRVMyZHo5dF9kODJFN2pUY1pUdlpNV1BjbGJDUThBSk92S0ZvRmhwUUczTWw2TEpZUkxYcHZIRHBVUktSbU83aUE2Nk1VM25Td2RsNE5xbXdOZTNaY0VpSF9GM3hmb3N3blQ0aHRiX2xFbzhCYmx0RkJNaGJzWlRiQW5DSXZhOTdveUFYb2xqV0c5TFhOb0dwbk1qV2Z2QUdSSXlEYXhaeGFja9IB0AFBVV95cUxNUE54azR4M1pLeDV4ZVRGeWlrc0Y3UnZOc3BTLTEzUXFhR0VteVJjN1BnbFJiSGRKM2E1bmtKTHpEanlRdGdpd0E1TDZFT2x1NVJqSW9tTExIeFJGbk9ZVHNuR3EwbzRPQ0NUVHdsS01uZzR3S3B1RFJrSDVtUkl4ZDVwTHgzREFYemJUQXlpaFNSNWt0alBqdjF6Wk9POERDaU9Tb25JalZqeHdPMWstOFlUNTVZSU1SZ1ZZZ3BWVGNkZHMzTHRPTmFDMms5MTND?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Kabarindo.com",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T16:01:56+00:00"
+  },
+  {
    "judul": "Labu Kuning, Bahan Pangan Lokal yang Kaya Nutrisi untuk Mendukung Kesehatan Tubuh",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVpoTXBHeno4NTJKeGEzZFVMOVh5dWdZdU8ybzZIOWFFUHFmbmFhRmFETFdNZ2p0Qy1PUGdpYWZNcTU1Z3lDLWlqSTNMQ0V5WmoyS3Z1U0RqbV9yNEpiNmVsay1rd2VVM0hHQmtYT3pkVS1XNk1uU2d3WUFmVGp6cGZ1QmE0U0RkcGlpR0RnRmpVVWNqbUtMSFBNM1F0ZUJhTF84ZjBpWXJ3V2FrejcyLWVJd1JhN0pqc2R2Zg?oc=5",
    "ringkasan": "",
@@ -196,6 +476,16 @@
    "waktu": "2026-12-17T16:01:00+00:00"
   },
   {
+   "judul": "Sinergi Bhabinkamtibmas Desa Sungikulon Bersama Petani Jagung, Dukung Ketahanan Pangan",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1FsZ0pvS19Ec3lrckRDSmwxMWZLdE9BaTM0U29zRVlvajVBTW5FY3llNXl3OVFCU0pqSFRYYkNLWHoxMlRhQjRIeG1LYkFCV3dGM3kzTjg1NXRRaGdIOHZYRmh2Z0FBbTM4N3dXajhsQVZ3QlJHdndrUW5YdmFHWTdmTDNLNWR3d1RGamlGaVIycnhRSXh6VENZcnQ1b2lrZDhQSlJPSzZqaVNaQkpPX25qVkhwdllQdFhaVXc3QzhoQ0tUdURn?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "polrespasuruankota.com",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T15:48:44+00:00"
+  },
+  {
    "judul": "Buku LPEM FEB UI Mengulas Arah Ekonomi Indonesia 2030",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WZUozR19iN0xFNmZOZVhfYjhOREhVVmVndEp4MTNnNDdiNlZCcHhGYUV2UzdteTUtY3UwZ3pETmszdl90WFpiQXo2U2ZUY0FiVHhkNEU4M3FQek5SQnlhMFQxZHRLTEcxWTcwMWU3QlUzUQ?oc=5",
    "ringkasan": "",
@@ -204,16 +494,6 @@
    "tema": "makro",
    "bahasa": "id",
    "waktu": "2026-12-17T15:43:51+00:00"
-  },
-  {
-   "judul": "STKIP Tanjungpura Siap Jadi Institut, Siapkan Prodi Teknologi Hasil Perikanan",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVi1yaHJRcnlNaE9Sa1N6MV9Jci11X3RXRUFQLTdZYkMtWWRTVnRfWGZiM0ZsLVJCTGo3YlJJdVVHMEpoTE05dWdZYTJKOGdsUTBkOVBUZG5FdjAzWVpTV3IySFFtSnpMVlVIVWJfRUxMbTFtcHc0ckdTYUFmRFktdkVrc0t4YThmQm42MGVGUjB6SjZTU2NSUVNmSDQ1S3Z6clI3UlJnenNGQVF4a21oWkVGT0ZCczRlQ05IWEFWUHNYZHVDMHZ4X213?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Pontianak Post",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T15:37:20+00:00"
   },
   {
    "judul": "Provinsi Banten Lima Besar Penyumbang Ekspor Ekonomi Kreatif, Gubernur Andra Soni Dorong Potensi Lokal",
@@ -276,24 +556,24 @@
    "waktu": "2026-12-17T15:09:51+00:00"
   },
   {
-   "judul": "BKP-BTR Dukung Naumatang Jadi Lumbung Pangan, Empat Komoditas Mulai Ditanam",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPckJDUWw1NTZzYTdfMDBuaDVkXzlGbE9fNVBBT082U0NTaEh4enYtLVlXREFodDdtOVRkbXVndGRnOUUzNHMwMXlEcTNpd0Q1cmp3UXZEeVFCeGVlOVc0eGtJako3a2NIRWVBcTlsMmpkeU1jbVY4TW5pajRTcnY0WDZnOUJfYVBmdGhxSktnQXJLdG8tNGlQRHBtMVVid0Y0RjZCMVVVcjRYQQ?oc=5",
+   "judul": "Dinas Pangan Sulbar Paparkan Kesiapan Hadapi Lonjakan Kebutuhan Pangan Jelang Nataru di TVRI",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFdCRF9OYzliYkt2Mkpaa09BY1BQbTNKWHI1VGdtc2h5dlZvU2RLNVBwcDZXejA0QnRxZnpXem9Eak1JX2w0YXdjUzBjOVZPVW1mN0dfd3ZKOU5LQUs4UEp5TWw3VS1PaU5QWk5hM1RwRTZQdzlLUy0yNEwzS2N1Q0s2RjVteTA4VG9BTnl4Wk1TSnJGemVTdlJja2J4R1piNW9YZkNGNXRaVVAxQWVmN3JFaVVRZTcwSUtDaE8tNA?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "Maluku Post",
+   "sumber": "sulbarprov.go.id",
    "tema": "pertanian",
    "bahasa": "id",
-   "waktu": "2026-12-17T15:08:49+00:00"
+   "waktu": "2026-12-17T15:09:37+00:00"
   },
   {
-   "judul": "Pemkot Ambon Benahi Tata Kelola Distribusi Hasil Perikanan, Nelayan Didorong Lebih Sejahtera",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb2VobEwzZkhjakh4U2dmUTlkcGRaVy1WWlpBek5weHp4cFlwUGh2SGxqR1I5em8wQ2p6dUM3QmZaMmFPY0FOZzNrV2hxY1hCcUJKRWJZYjhLMXBaTVNsZkFabEdndEowNUJoOEp6QVpUeDBVTklZNE1ieVdLTmozSmtQMl9lbExBRXNMeUVSX21Xa2s?oc=5",
+   "judul": "Bupati Saipul dan Wabup Iwan Serahkan 100 Paket Alat Penangkapan Ikan kepada 10 KUB Nelayan di Pohuwato",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOGZ2ZUZHLVRiUDY1ZURxMGY3bzBLdTBZd0l0S1l1SURmSnh4VHlJMW5tb3ZCZzJ6dFR5NXhLUVExbDJLSUZPdEJfY3UwRmZwaWdSTkNfV2E3aG1HeWl5WGU1V24yTk9XbUJCdXhkX3N6dXF3Mm8wZlZaVkdRYm9EeWJ4WW9tM1Fqa29hUjV1VWstcDJSekxnRWVpTFNkUFo2eEVUZTlkd2cwbUs3d2dYVGtobjhESENCakpTN0k3VGNwSWZ6SDJzUUFwRUJqcVZxTm1CSkdBR3ZhazhldlhnbHVhSHdja3NFcldRUUg1UnVHejA?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "Ambon Terkini",
+   "sumber": "Pemerintah Kabupaten Pohuwato",
    "tema": "pertanian",
    "bahasa": "id",
-   "waktu": "2026-12-17T15:06:01+00:00"
+   "waktu": "2026-12-17T15:03:49+00:00"
   },
   {
    "judul": "Kemendag Beber Masalah Konsumen dari Tiket Konser hingga Paylater",
@@ -306,6 +586,16 @@
    "waktu": "2026-12-17T15:01:15+00:00"
   },
   {
+   "judul": "DPR Perjuangkan Penguatan Anggaran dan SDM Labkesmas Lampung",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjVYZXVXdFY4SkM3MUFYNjBpY3BHR0NPOGIyWk81Z2VGTHBOS1RBQmRzWmlteGR1WjZPQW82MFZQcVFvbDg3Q0VwTnV2VFBxSHplU3BYRldxSktwdlpfV0N2WEloZGl0X3l2RElWNlFiOHBaUkI4dUxDMVFvMWNCMEZCUUt6SlgzTEZR?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Inilah.com",
+   "tema": "politik",
+   "bahasa": "id",
+   "waktu": "2026-12-17T15:01:00+00:00"
+  },
+  {
    "judul": "Trump Terjunkan Pasukan Kepung Negara Ini, Tuntut Presiden Lengser",
    "link": "https://www.cnbcindonesia.com/news/20261217174028-4-795182/trump-terjunkan-pasukan-kepung-negara-ini-tuntut-presiden-lengser",
    "ringkasan": "Amerika Serikat akan mengirim ratusan personel militer ke Teluk Guantanamo, meningkatkan tekanan pada Kuba. Trump mendesak pergantian rezim di negara tersebut.",
@@ -314,6 +604,36 @@
    "tema": "global",
    "bahasa": "id",
    "waktu": "2026-12-17T15:00:00+00:00"
+  },
+  {
+   "judul": "Jelang Nataru, BBPOM dan Pemko Padang Perketat Pengawasan Keamanan Pangan",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTdLZ0pBZlFPOWtLWEpHSFhvZUtMMTRCM0ZUcEhVRXlZMHRXanB2N2w3aEtzWEkzZU5OdWJ1VkFmbHo5TzJjc1dmNi10d0F2NG5uenFMZUgzN2hQQ3I5VThLTEVRalJIa2JLNDJBa09sTE4tWmd3UjFUMUR1VFJZQ21kR0lweWtSam55d25zZnhVdC1UZTFQbmR3VnliVGVtcnc?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Pemerintah Kota Padang",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T14:58:23+00:00"
+  },
+  {
+   "judul": "Staf Ahli Kemenko Pangan: KDMP Jadi Simpul Rantai Pasok Pangan Program MBG",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSldQRndLSmNQWmZNZ0dQb0p4Sml2TWZ4RVVyZzlRNWhJMmpCZ1p2NUVPa2FVaE4wa1pkWVNNQzZnU2VVSEN0NkNmcDBVT0FHRWE1aUxQZlFOYXRsU1Uzb05rZDZ1MUh4UE5KQXUwb2tDVEI5VS1paS1ZdGxoNTBDWDN1NW1aV0M1WEloQk1MV1htQTJqdDM0WkhQQ0NUQQ?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Bela Rakyat",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T14:53:21+00:00"
+  },
+  {
+   "judul": "Jangkau 8,88 Juta Penerima Manfaat, Pemprov Jateng Perkuat Keamanan Pangan",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdi03UDFqSUlrbjZKbGEtOVlSeDdwZVZtMlZBcTZpWjNLcTZVWHdjQ2MyQjZFSy1fcWFIYkV1aU9DaFZ1TTZhLWloa21xaGE1XzJlRXRSOVpHUVc1Nm92Si1IU3oyTERhZm9DZUk4ZjlRZzVSX3hCZU5XQ2xHTGYxRUJWQThMWEgxc2FHVXp3MEdhQ3VBaHo0Y3hrYUs?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Bela Rakyat",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T14:53:21+00:00"
   },
   {
    "judul": "Penerbangan ke Medan hingga Bali Bakal Bertambah Selama Nataru",
@@ -334,6 +654,16 @@
    "tema": "pertanian",
    "bahasa": "id",
    "waktu": "2026-12-17T14:45:20+00:00"
+  },
+  {
+   "judul": "Beras Bantuan Pangan Dikeluhkan Warga Subang hingga Dijual Rp 90.000 Per Karung, Bulog: Itu Kualitas Medium",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaDRvRml4cElZZE45QmtEbGdvdzdscHpTeTZsQlRzMTR5Y0Itdl9FVzBFbEdSeUpqLXlob3N2LXhuTWtHVVpkMEZBN21kVWNjSUh2WkNRVFJzRXZRbG5pbjRxeFlvSTRqcDVOVVc4SlBjdVdISnV2aDhzZ1k1MWFDcDhzdHJuZGRlN1V5THVDSDlpY2tLX3VQa2gzdGl4alFwSUF5VlVjc0hNRS1DMjNZQm1OQUJ2TGtUZXlQT0hLOTk0QUs2RkptbHYtYkhSdw?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Kompas.com",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T14:45:00+00:00"
   },
   {
    "judul": "Pengusaha Bakal Hati-Hati Ekspansi di 2027, Tunjuk Biang Keladi Utama",
@@ -366,16 +696,6 @@
    "waktu": "2026-12-17T14:38:01+00:00"
   },
   {
-   "judul": "Wapres Amran Tegaskan Penguatan Kemitraan RI-Tiongkok Harus Tingkatkan Kesejahteraan Masyarakat",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1cwN3dQVkdhbENhMnFlVmNaYU9jTU5mVWVnUk04aUstVWI0bTBGbS15anhjaUVQaTN1WVo1dEVydjlPQkRlcFMtMFhCc29mc29oTEFGdjI1VXQtck8wYXdUYmcxcnBpLUtrWGxsOWVDZ3pyVlVYa3ZRa3lHMGczQXJwVmZ0aXRBLWZFOUF3RHFpcGh4MUxsRnFHWUpGSnhueHIwdjNNMXhvbGRIdmdpNnRRSkNabDN2NUotRm1QQVhxZjFwSTFfOXN3cW5VRjE0a3pDRlpYbw?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "TVRI News",
-   "tema": "global",
-   "bahasa": "id",
-   "waktu": "2026-12-17T14:36:17+00:00"
-  },
-  {
    "judul": "BBPOM Surabaya Gandeng SAKA POM Edukasi Pangan Aman di Mojokerto",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMGIxQWpfRFYzb1JwSVdOajNLM3B0MXEwT3NxOG9nOTA0cHVaQ2x6ZVNXOEZmWXFmbllFcXE5WDJtYWh4MDZzLWVfQ1dyWEdDbmZPTG4ydm4wcGl1cUt2dzhZci05WExuTXpwb2RvRldKTVRxZnJNZF9OaDBMRURfSjBTM0lPSTU4TDI2bg?oc=5",
    "ringkasan": "",
@@ -384,6 +704,16 @@
    "tema": "pertanian",
    "bahasa": "id",
    "waktu": "2026-12-17T14:33:39+00:00"
+  },
+  {
+   "judul": "Dorong Sinergi Tata Kelola Cadangan Pangan",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ISmwwYWNMYUFFclM3U051aDQ2Q2hrRFlaRUw0a1FLU3JSNG0wSjNNTmNyYkZRTDhRandDSEQwcW5yVURCa1BHQ1hTVTFDYlNsdWkyS0NaeFQtSW9McFRSSW5rWm9KcVBIdmZGZ3pfLV9YV09SbkI4Q21RSQ?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Harian Bhirawa",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T14:30:24+00:00"
   },
   {
    "judul": "Ekonom Beberkan Faktor Penopang Ekonomi RI Tetap Tumbuh",
@@ -406,14 +736,14 @@
    "waktu": "2026-12-17T14:30:01+00:00"
   },
   {
-   "judul": "Daya Beli dan Harga Pangan di Tengah Pertumbuhan Ekonomi",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOREFidm5IM0FEdWZJNHhNYzJQMFV5VkdNaUdvU3RCbGg3QkZIZk5NRTQxTGVVbmtwQ1hTVEU5b1V4eGh1SnpSQVU2NTNNMW1EcndGR1lIUlpmUXZQYzh3ZUpxSUt3S3RuTFpXSmstOXFMU0lJNjZoLWFvT2ZvQUt4T0pHTXUzUUhaNFI1dkY1VFhoQ0YtNFVQWGt6VlBsNEw0N0F4SXFxSTVwNEJJa3VJbGdfSnIxVXl5N0RPUUY0eXZkN2ZiTnZHXw?oc=5",
+   "judul": "Wapres Amran Tegaskan Penguatan Kemitraan RI-Tiongkok Harus Tingkatkan Kesejahteraan Masyarakat",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1cwN3dQVkdhbENhMnFlVmNaYU9jTU5mVWVnUk04aUstVWI0bTBGbS15anhjaUVQaTN1WVo1dEVydjlPQkRlcFMtMFhCc29mc29oTEFGdjI1VXQtck8wYXdUYmcxcnBpLUtrWGxsOWVDZ3pyVlVYa3ZRa3lHMGczQXJwVmZ0aXRBLWZFOUF3RHFpcGh4MUxsRnFHWUpGSnhueHIwdjNNMXhvbGRIdmdpNnRRSkNabDN2NUotRm1QQVhxZjFwSTFfOXN3cW5VRjE0a3pDRlpYbw?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "Kompasiana.com",
-   "tema": "makro",
+   "sumber": "TVRI News",
+   "tema": "global",
    "bahasa": "id",
-   "waktu": "2026-12-17T14:28:58+00:00"
+   "waktu": "2026-12-17T14:28:00+00:00"
   },
   {
    "judul": "Simak! Ini Jadwal Operasional Bank Indonesia Jelang Natal-Akhir 2026",
@@ -437,10 +767,10 @@
   },
   {
    "judul": "Pertumbuhan Ekonomi Indonesia 2026 Tembus 5,6 Persen Versi OECD",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVhrRk1BT2J0MVVJbFZ2Qk1URzU0U2ZTS0h0YS1aY201dVpyNUVqcm5aa1R2VVRsZHlydExWR3BoVkphNWJRTjZGX2t2bE9PMkZNb09GWmNic1ZBbGlpd0d4ZWU4U0xHWnU4bXNYWjRUU24yUDZKbXlQOWFFa2JXcXZkenFiQnZSUk5BVmlrZFVlLUhDNTBDenM4ZmxSZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTFSMUxEU0xYOUdJaS1NNkc3QU1sQkQyRVVLU2dHRUJJak03djBDamh0Tk9uLWh3UFlSZWlXTXNnbkUxbFVveVlhd3dfR2dyV3pMRFI2ZDhvNUY0MmtGYS1QZk0xaGppVWpOanJRMUdabjBWVTY0MFNldlBrMDU0SUFMYVRfSjRwelNEX2JGM2xpeURBN1Fj0gGXAUFVX3lxTFBBMVIxTERTTFg5R0lpLU02RzdBTWxCRDJFVUtTZ0dFQklqTTd2MENqaHROT24taHdQWVJlaVdNc2duRTFsVW95WWF3d19HZ3JXekxEUjZkOG81RjQya0ZhLVBmTTFoamlVak5qclExR1puMFZVNjQwU2V2UGswNTRJQUxhVF9KNHB6U0RfYkYzbGl5REE3UWM?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "BorneoFlash.com",
+   "sumber": "BorneoFlash.com | Update terbaru informasi bumi borneo",
    "tema": "makro",
    "bahasa": "id",
    "waktu": "2026-12-17T14:20:00+00:00"
@@ -474,16 +804,6 @@
    "tema": "makro",
    "bahasa": "id",
    "waktu": "2026-12-17T14:15:07+00:00"
-  },
-  {
-   "judul": "Peringkat Kedua di G20, Ekonomi RI Era Presiden Prabowo Kian Dipercaya Dunia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOUVBckZLRThFWktnZ282M1hDWmZmbWpJX01zZlV4RWY4bUNqRnBvYjlOSU1LTUtRSzMteGJJSnRIZTJmSDQ5YzhaQ3NPZFJkVzNmdDJtalpjTUlkTmIzUUktQzlVVS03eUJNVlJVZGpuenBza0E4UFZLQ0ZTUUtLOEN2LUxDcGpjaDVwOFJWTldRZ0dJdGJqNUJ0MGdoWjFWcjl4SQ?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "investigasi88.com",
-   "tema": "politik",
-   "bahasa": "id",
-   "waktu": "2026-12-17T14:11:06+00:00"
   },
   {
    "judul": "Cek Kegiatan Operasional Bank Indonesia Jelang Natal dan Akhir Tahun 2026",
@@ -546,16 +866,6 @@
    "waktu": "2026-12-17T13:59:53+00:00"
   },
   {
-   "judul": "Petani di Babat Supat Muba Diduga Ditembak Orang Tak Dikenal di Rumah, Polisi Selidiki Pelaku dan Motif",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNajduc1RyTEU0QTBTVFNJd2ZDaEpRTjk0dXBCcnd5RXowSjFiWFczcDN4N2RTejVPZnI4UGd5R1lGcHZvVUlKMUl3bE5aMGpnOFpfU2hnM01PWWJXTU1XNlluY0IzaGpCUU9sX2V2aXE3ODZNWGt2b0RXa2N4akNTR2xUZk9NRF9SWThFVDUwcG1JT3BtU2prQ0hRSGxWQWxsTjlYZVg2YlRoTExuLUxURURCZ09lSVRIWW1nXzdiVUM3bmZPbTdlVG9raXJMVDFoblUwcjVGREltc2IzY0RKQ0pvRUwzZw?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Tribratanews Polda Sumsel",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T13:58:00+00:00"
-  },
-  {
    "judul": "Menkeu: Ekonomi Indonesia Tumbuh 5,47 pada Kuartal III",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUnFOQzdOTEl4bFNDZEFEbTE5dHdtaG1GYVk1ckh3ZmI4YWFfWnE2dmVGSnZ1aVgzdUFlaGdZMzhBbmVvdXhCNW1FUXFUSzRWbGwwMmpnZ2NaS3ZZT21LaWtHcjgzNGdZeVhnaVd6MV9PTE1qUlFUdVJoeDFVYUxCTEZkYUQ?oc=5",
    "ringkasan": "",
@@ -566,14 +876,14 @@
    "waktu": "2026-12-17T13:57:15+00:00"
   },
   {
-   "judul": "Pemprov Lampung Siapkan Gerakan Satu Juta Tanaman Cabai, Perkuat Kemandirian Pangan dan Kendalikan Inflasi",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXluOV9JdS1KaTU3MEphS3JkdlVZazdEWEhhQlV2bXN1UlZLakJfTFJvQmRZbmd0ZHV2VlBEcGdMdEswOWg0anRQOFNFN3pQajFnMVFMa1N5eUF0ZFI0SzJheTM0dHpRejA5bUhaNEVCMXZNS3ZMOURhYl9rOFRoSC1iQjlxYU92RWJwOHlZcDZyRkFCczlOQWhDSzR0SE11anlQdHBINHJYNVZCUDZjMEExTkgzblF5U1hCTHpCQVIzZDBT?oc=5",
+   "judul": "Tiga Pimpinan LPEM FEB UI Usai Kritisi Program MBG dan Ekonomi Hingga Membuat Presiden Prabowo Marah - Info Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPalcxeWlMY3JFYkRTZUxITS01VzlCeldtMThPSlNBb1cxRlBRNXk4TW1hY1RoTE13eHh2dlFhU3dnLW9id0lBMEpXQk1lTThyX3pOSFRfcll0U3hxYUhMbTZuUkFxVnBDUWxCaEE5RGhqeGhMVThWb0tyQl9tb1lCa3h5d1huNWtaYnhKU05CYzVZUXBIcEh2VnZBcE8xQmFtZ2Y0S2pLYklIWmVkOFZLdXJtdjVkWVh2QkZqV1RxR3pZTG8zOFpETEE5N3pHUU9tSWhlQkxYbTFpX3pTTkFLeWUzb3duTXROWS1j0gHwAUFVX3lxTFBuSnJVNkpBbVN4bTc0bnJuelllXzNNalpIUGlTczdGamxQbHd5ejhFa2pyeEFzYTdYYzdDUGFtY053b0tReUpqUDQ2dm1uTFNucGZCZlFjVDJOVFJoZUJmWTZ6eGxIeHhqeDNrMmstMnVoazJmd2wzRzk4SlBkaGtQYm1ERGN4UFZaSjFRUUVHcDBzdkJLcnBwVld6YS1uUEVsTTZ1WnFYektBbWR5VVBidTBIbk5oZ0k2Z0pQRGY1OUZ5c0JMb2NlX3hrRS1RaEdMMGpEeHYwdnItY1BVRWN6WUs0LWRTWXRzSXVZellRSw?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "radarcom.id",
-   "tema": "pertanian",
+   "sumber": "Info Indonesia",
+   "tema": "politik",
    "bahasa": "id",
-   "waktu": "2026-12-17T13:57:00+00:00"
+   "waktu": "2026-12-17T13:56:31+00:00"
   },
   {
    "judul": "Zhao Leji Proyeksikan Perdagangan RI-China Tembus 200 Miliar Dolar AS Tahun Ini",
@@ -584,16 +894,6 @@
    "tema": "moneter",
    "bahasa": "id",
    "waktu": "2026-12-17T13:53:20+00:00"
-  },
-  {
-   "judul": "Pertumbuhan Ekonomi 5,45%, Tapi Kenapa Dompet Kita Masih Sesak? Halaman 1",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSndlYllOeWZIWDJJeXlWcWsyNTF0QVJwdk13MmJfX3lpWVNWQm1OVWtDUGpnWWVTeDJrQmNjX3UzZkpRQ1dWcGNqazk2S3hfbXNKNlNlQ3dzX2hXQnhEM29QUUlXN0xBVWxSc295a3R4OWVFY0k2ZGFwZjdTdkw0NkY5cVc5T0xaTHVhZWpoN2NmSzZ3TW9nWVpKd09YX3RPX1hfNVQ4YkRLTURfN1N1aTZxblBNWHhmRGRpTDEtZlVmY3dobklaWWUwUVA?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Kompasiana.com",
-   "tema": "makro",
-   "bahasa": "id",
-   "waktu": "2026-12-17T13:52:32+00:00"
   },
   {
    "judul": "JTrust Bank Angkat Abdullah Firman Wibowo sebagai Direktur Utama",
@@ -676,6 +976,16 @@
    "waktu": "2026-12-17T13:36:46+00:00"
   },
   {
+   "judul": "Jaga Daya Beli di Tengah Kenaikan BI Rate",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHYVhmdm5Za1ZBcUxMRTJuRnJ4TV92ZEo2ekRMVU1Lcjh1ZFhuaExqQ0hvQ2l3RUkzY1p5NFU1bHg1dVFadlNzaFp4LWotaXVU?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "UMY",
+   "tema": "moneter",
+   "bahasa": "id",
+   "waktu": "2026-12-17T13:33:00+00:00"
+  },
+  {
    "judul": "DJP Raup Rp53,9 T dari Pemeriksaan Pajak 2026, Terbesar dari Tambang",
    "link": "https://www.cnnindonesia.com/ekonomi/20261217200406-532-1440200/djp-raup-rp539-t-dari-pemeriksaan-pajak-2026-terbesar-dari-tambang",
    "ringkasan": "DJP mencatat penerimaan pajak Rp53,9 triliun hingga Desember 2026, tumbuh 11,95 persen. Sektor pertambangan menyumbang kontribusi terbesar.",
@@ -684,16 +994,6 @@
    "tema": "fiskal",
    "bahasa": "id",
    "waktu": "2026-12-17T13:31:21+00:00"
-  },
-  {
-   "judul": "Jaga stabilisasi pasokan dan Harga pangan, pemkot kembali gelar GPM",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGsyNkxab3ZUMXNGX19odG9DMlFjb0tVSXN3d3VndnFwcmd2QzRkclc1NDd2UnBmTDFLRkJDalRXNENtMW1jMXNCOFpnbjJ5Zk1Mcmxhc2puRldjZVplWkxQMHZ5MDBtd01SaUNsUGlrem4yUlJRd1N5cUJwb2tGM2RkdUt0TUhhcHVibXhnNVh0Rjg?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Ambon Terkini",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T13:30:54+00:00"
   },
   {
    "judul": "397.179 Barel Minyak Mentah dari Aljazair Mengalir ke Indonesia",
@@ -706,34 +1006,14 @@
    "waktu": "2026-12-17T13:29:37+00:00"
   },
   {
-   "judul": "Prabowo Bawa Pulang Investasi Rp62,95 Triliun dari KTT G20 Miami",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOclB1SU9ac0F4dXNIeHFuNEF3b3RLS25wMmVvM29hejVSYVZBdUE5MXRFZ3JzR3F4bDFiSWcyclpFVHNjeGxRSXZ1M21OX0d6cGs4YTBYaXpBa2pCVF9tN1VndDhzcGp3a1lFWjFsQXhfc3ZVMEw4RFBRNV9HMXdzYnh1QURYVThlRkxkZ2VzdTl4azA2ZmlzTjV3?oc=5",
+   "judul": "BI Rate Naik 6.25 Persen, Pakar UMY Ingatkan Risiko Cicilan Membengkak dan Konsumsi Melemah",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMMGpwaWR3cVEwYWJ2SmtOek5oMkVxSF9mWDVUekhqSHFTVnl1TlFhQ0I5bjBqQTh0bWZzaElRYkQ3aVZxMjM1SnQyX0RpNGdhWFd6MnFrbHFodw?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "idisnews.co.id",
-   "tema": "makro",
+   "sumber": "UMY",
+   "tema": "moneter",
    "bahasa": "id",
-   "waktu": "2026-12-17T13:27:00+00:00"
-  },
-  {
-   "judul": "Foto : Bakom Klaim Dunia Akui Kinerja Ekonomi Indonesia di Bawah Prabowo Halaman 1",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWm5qN09IbmNQb1R1M3VmbFJ5YUJERzdWSzRDMHM2aWxNY1pGZ0hBR1FPa2FnYWV2SmpRNy1PcjktQ05yc2VoVFZOdzlUbmFoRWNYb3ZvWWppdEJOY2lvUHloYnlyaFh5UUZpUjF0X2I2WTlBWF9BdGFlMng3RkdUdmg2MUFDNFFHbFkzSlJUdTFZNUF3SU1Kc09CcTU1YkVsLU5vUnh1X2V0OVdtX3hmSS1ZS3BvRVFFMUROOE1yQWE3Mi11?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Kompas.com",
-   "tema": "makro",
-   "bahasa": "id",
-   "waktu": "2026-12-17T13:26:51+00:00"
-  },
-  {
-   "judul": "Metty Triantika Dorong Optimalisasi 29 Cagar Budaya Cianjur untuk Dongkrak Pariwisata dan Ekonomi",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORkI0N1dGWGtDV1hGNXYyanFMWHo3aWp0bVdfcGJWaXh4eWdsV1lTTnlLMjhRQzFNVVRHSGppQmgwRDh6NjRJcDdtSmtHZHdrTnBER2xpVlJvZDgyMHZmRmF2WHpEblVvXzF1RUp4azRSUURUMGQ0SE5wQzVuV1Y1QnVmODZFSnFnZlpJMkUzQUJyTG9rMnBQemRfVmUzRXc2N0JFc1VVcXV4WUtVRmtPbjBsYTdrZEpNYlZDVFVUUlFHQTRwb1BvcFlRazkxMVBKYzc1WFU2QUlIbDdnbVNfa0FmVDc?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Pikiran Rakyat Jabar",
-   "tema": "politik",
-   "bahasa": "id",
-   "waktu": "2026-12-17T13:18:59+00:00"
+   "waktu": "2026-12-17T13:20:00+00:00"
   },
   {
    "judul": "Bakom Klaim Dunia Akui Kinerja Ekonomi Indonesia di Bawah Prabowo",
@@ -786,14 +1066,14 @@
    "waktu": "2026-12-17T13:12:15+00:00"
   },
   {
-   "judul": "Ekonom Nilai Target Pajak APBN 2027 Terlalu Optimistis",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12WDFhaW1mT0NWaWR0VmN4Nk9JZGdDODR1dkdvamE0ZGktOTJKdkVKLVRoR2gzOGVaSlhFVGtqMnlYb0c2eDZ6b2s3blppSVNhQkVRN0NMSkdTQjRIbmNtNzNKVDliYTBuMkRnSmVTWkdaNTQ?oc=5",
+   "judul": "Peringkat Kedua di G20, Ekonomi RI Era Presiden Prabowo Kian Dipercaya Dunia",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPejZxekpMQks0MHFOY1UxVXZkT2NCWENFbXlQLU1JZEhrSW01S19HUEt5TUtDdWZPTmxteHZyN1NRR2pGVWpnYnlzVUxsVXZ6UHJzUzdRQ0o1OTFZOS1TTXJUTWJBSnp4Y1RoTEw0ODZwZ3Blb0pFR0w5TE9xMkhUMmNFdmtYTHNHOVJ2dkhEVldDWjlKZTlCQ3RWNjFkR2VjaHFueU5xSzF4TUFzRUJWNmhQR3BSbkRoSlBZR3VYbEhpR2JVOHlNNw?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "MediaKompeten",
+   "sumber": "Media Budaya Indonesia",
    "tema": "politik",
    "bahasa": "id",
-   "waktu": "2026-12-17T13:11:13+00:00"
+   "waktu": "2026-12-17T13:12:00+00:00"
   },
   {
    "judul": "Pemerintah Salurkan Bansos dan Subsidi Jelang Tahun Baru",
@@ -860,7 +1140,7 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBadThnVGtVZ2ZZWHlOYkg1X1l6RUg3OXdwa2d1NFR1bVQzUE9yQVZjbWx2SGQxZWJrYjB1M3Y1cVJmMjl4dVRpT3VhMThheUtNYkZBb0tsb3N3b3A0eEppQVVoZFVZcEpHVjNrbzZfQ0tuUQ?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "www.suaralandak.co.id",
+   "sumber": "https://www.suaralandak.co.id/",
    "tema": "politik",
    "bahasa": "id",
    "waktu": "2026-12-17T13:03:47+00:00"
@@ -874,16 +1154,6 @@
    "tema": "moneter",
    "bahasa": "id",
    "waktu": "2026-12-17T13:00:23+00:00"
-  },
-  {
-   "judul": "Infografis: Penembakan Petani di Musi Banyuasin",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWM3WEZaTHhCMGkwS1o3ZlVZUkVHUTYyS3pzVzNZM21BZ0MyTGpzLWtDcmh5Q3NJdFkwNm9aV1QxRDJTcGNaZ0xSUlJfUUl0am12cERsT2R5N1FwX1VRbzZJN0VLUFRVYTFBdUVvV28zY1l4OEVKODJ3OXFSdFdMeWhZdWdsUjZaNFBNNU92NVB6MWxNYWU2WkQzWFN1OHh5aFk5SzFmN3NZWFnSAbABQVVfeXFMTkM1TkJzcDZKUVB0dVdGYlpzSWVRaHl2VzlpaWpTOXZaMGx4Y2hBUy1NRWFsbzE1SWUtSjF3RWNkUjkyeVFKcFRhZWNacEF1WHIxR2hyV1RKb2R4ek1zcjZackVuOWdhREhSVTdGSXZFMjZTejl0M2xzQUhCTjhlXzlJa0dnbDNvTzVWdXBFekRic3dqdVNBT1p6T3lBd0JxM21HMUYyNHdrc3R4c05UUHg?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "detikcom",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T13:00:13+00:00"
   },
   {
    "judul": "Bahlil Temui INPEX di Tokyo, Minta FID Blok Masela Dipercepat",
@@ -946,6 +1216,16 @@
    "waktu": "2026-12-17T12:44:59+00:00"
   },
   {
+   "judul": "OECD Tempatkan RI di Posisi Kedua Pertumbuhan Ekonomi Tertinggi G20, Pemerintah Respons Positif",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYzc3VHVHTlRRNlNnbnpLWi0wNkdkRHBJeFlRNGkyZFhYVW92blZDWFpJOUYyWGhfM19xdzJLWlhpQUdOU0lEb3gtelQ2MnZLVElLVFNJRWVCYlNfTzZ2T3lua213dndyWEttMVRzNGtnRFU2YVhweEppb1FnTHAtNERPX01qQkVIZWl6SFBRMmFHcGhYWl9UNUpyTXpCNGt4bklfT1lpX2xGczl4Snp3NnIwYjlXVWxtUHd3VXNR?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Kedai Pena",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T12:43:40+00:00"
+  },
+  {
    "judul": "Bansos hingga Subsidi Energi Jadi Andalan Pemerintah Jaga Daya Beli Akhir Tahun",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPck5MTS1rR1k5eHVMc3ZDcThPMk44dm1RMGRVeTFNa0dmMWc1MzlXdFoxZXh5X0k3TDV4V0Y5cVc5cDlCd2Rtdk9qQjBRLVJKVmdkRTA2SzJ4Z0tZbURRS1VpWFhscmkzazlIQjRiRzNtcWFzZldaa0gtQzFrbmRfV2d1dS1idUQtTGNsZWhLY3J3ckh4eEZKUjBsb0tNdkFFb2V1QllkLTJGSzFQVGhQUjIxRHg2WXcwNmt3ZXNXajByZkE?oc=5",
    "ringkasan": "",
@@ -966,16 +1246,6 @@
    "waktu": "2026-12-17T12:41:49+00:00"
   },
   {
-   "judul": "Rakornas dan Expo Ekonomi Kreatif 2026 Perkuat Kolaborasi Pusat-Daerah",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWTVYdFBDTWtqMU9ONnRpWWQxX2dxVmRJYlhIVVpvMTlrS1FJWm9SanAwVXlFOGlBVmo1QkRRMFZjQzIwYjAxdXJJZzJ5d1lmSWRsMGlTSkxrYkdDNnFLX1JXb21DYmY2aXJfQ3pOa2MzblVKWWYzcWVyMW9fV2ZrWENwUGQwZDVudU1nRnBub1RuME14Z1kzSlVueHZ2X1NvclJRS045SE9MWDhOYmM2REdUaVVGeWhmcUdMVzBUb1Y?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Kompas.com",
-   "tema": "makro",
-   "bahasa": "id",
-   "waktu": "2026-12-17T12:40:00+00:00"
-  },
-  {
    "judul": "Pemprov Jateng gencar gerakan pangan murah di beberapa daerah kendalikan inflasi",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZW5ycU44WHgtUWhPWklTSkg5SUFKZVpWcG9XWHhHcTBUS3JmeUUteXZVTVAxOEVSZEs0R29PWFkyYlFzZzVmc0xBUnctdk5KVUx6UXpwS3RxdFZZc0YxRGo4UE8yeTdLZVVudC1wNzF3V3VySnZnWFo5dEVGMVhpU3NGVjR3Yy1WNk9tQkxzOHR1VUlKMzZiNGVnajFMTUpXd1hMaV9KZ2c1SkFmN0hWUFIybTU1WFBJNGNwYWlfMHpjdw?oc=5",
    "ringkasan": "",
@@ -994,16 +1264,6 @@
    "tema": "fiskal",
    "bahasa": "id",
    "waktu": "2026-12-17T12:33:27+00:00"
-  },
-  {
-   "judul": "Gelar Rakornas & Expo, Menkraf Dorong Penguatan Ekonomi Kreatif Daerah",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORGJiNTVZdlZWVmhIQ01obnVESTc3UkZoRGVoQU52Y29ZZEZaLXpqU1AybVU1UGdLY1k4a0RGSGxMd1VWZEVZczlMdTNWdDlHRGR2SnRUaWt0Z2xGWTJha2JuVmtoTGV1bkpqZy0tY1Q0UGJrQ1VpdkJYZXZFV0xZZmxET0J2NFFHWWR4MnZ2MmJuMWdjSE9CdmxIa24wWENVN1d1Uk5iVlNxWEVRdDB0LVg3RjI3b2ZEMnc?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "RM.ID",
-   "tema": "makro",
-   "bahasa": "id",
-   "waktu": "2026-12-17T12:32:00+00:00"
   },
   {
    "judul": "Manfaatkan Musim Hujan, Pemkab Malang Percepat Tanam Padi untuk Jaga Produksi Pangan",
@@ -1034,6 +1294,16 @@
    "tema": "fiskal",
    "bahasa": "id",
    "waktu": "2026-12-17T12:30:05+00:00"
+  },
+  {
+   "judul": "Lampaui Target, Realisasi PAD Dinas Perikanan Bangka Tengah Tembus Rp511 Juta",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ0pURlloWUNqd0dhTzF3cXIzVkxCZjcwNjItS2FMcERJYW1PbnZfNHd0Vi1pWnlXNGNNUE43ZzNoc1FnWWs2cFJPajYyU3duVm1nYVExeE9hLVJVbEFuZ1ZSc1QwUDhCYnR4am11OFYwX25TNm1sRWRLTS1YdVpKTUNDRGpqMENwTExldWpzTVpUNk5ZMHVmZWVlZExHTVlpYVhXeFBjaU5jczlJSWNTb1ItbzRXTGtZ?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Tribunnews.com",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T12:24:56+00:00"
   },
   {
    "judul": "Jelang Akhir Tahun, Bakom Pastikan Fundamental Ekonomi RI Kuat!",
@@ -1136,24 +1406,14 @@
    "waktu": "2026-12-17T12:17:47+00:00"
   },
   {
-   "judul": "Ekonomi Maluku Timpang, Mercy Dorong Kebijakan Fiskal Berbasis Kepulauan Halaman 1",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNjFOTUhENFNkcktLSUhxS1NSOXhYNnMwM19mYjFRSlhWU3lkY3VnenZHNlo2MUtlZ1NlNjRTUGVSSFNUS052S1lzZElUQktJaEswYnhKVWFzQ0pwcFREbnNXTmdJMDZVUUs5N1dHZ0wtUkV0aVU1ckhPZE9qSU1nRnN1N05Ya3pBejBFN2NBQzdFbmRaRkNuRVI1cnlZSlJiUEpZbFNfWXRXYm8xNURwYVY4T0FvM1diWk53RmhVblQ4eHFrRGF0S2hn?oc=5",
+   "judul": "Ekonomi Maluku Timpang, Mercy Dorong Kebijakan Fiskal Berbasis Kepulauan Halaman all",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORDZmMGJyMFNZcmZKbzNYMXpneGFoaWFrN1E2SUctTVF1Z2VlN0c5ckNTVkZFdUJMcFFiX0dBM0F5ZFlWbmdnaHVDVTZ2STRyY28xRThqSTZnZ1FfUGxMdkdwZDZScTl2eU1ab1Blcm04eTFSU2xkOXBCdTFRRmtXLXB6a0ZxOHJqWF9hVUg1YjJWUlFseUpUYkdHdGxvYlhiM0YydnJsMjJCd0RUMGx1MW4tYVhwQklTR3Z4Ymxza1JVMUY3TFhaTGJYcnIwSzlHNjJ2SXN3?oc=5",
    "ringkasan": "",
    "gambar": null,
    "sumber": "Kompasiana.com",
    "tema": "politik",
    "bahasa": "id",
    "waktu": "2026-12-17T12:17:38+00:00"
-  },
-  {
-   "judul": "Plan Indonesia sebut 70 persen perempuan muda kuasai AI generatif",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ255R2tCX0g1RWhXU1RMd2h3Z01zaHB3WEZWRlhBLWtxMHRPb3p6RHZ4WkRPSVRSb3QxZVd0S3VJeVBScDRSRk9qMTA5WlNoTk9PTzB0Nm0zVzJyRElMSnBRa1JMNFduWFVUbmNVNnNGWnNacUg0eGlrRjlFWnA1VFc1aGxqYWtWMzhuZEdKVWJuclZYX3duX0Y3dF9hSllDZUdOekhpZnNkVHRQMVHSAa4BQVVfeXFMT0NueUdrQl9INUVoV1NUTHdod2dNc2hwd1hGVkZYQS1rcTB0T296ekR2eFpET0lUUm90MWVXdEt1SXlQUnA0UkZPajEwOVpTaE5PT08wdDZtM1cyckRJTEpwUWtSTDRXblhVVG5jVTZzRlpzWnFINHhpa0Y5RVpwNVRXNWhsamFrVjM4bmRHSlVibnJWWF93bl9GN3RfYUpZQ2VHTnpIaWZzZFR0UDFR?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "ANTARA News",
-   "tema": "makro",
-   "bahasa": "id",
-   "waktu": "2026-12-17T12:16:15+00:00"
   },
   {
    "judul": "Hadapi Nataru, Pertamina JBB Antisipasi Kenaikan Konsumsi Energi",
@@ -1206,16 +1466,6 @@
    "waktu": "2026-12-17T12:10:00+00:00"
   },
   {
-   "judul": "Jelang Nataru, Sonny T. Danaparamita Tekankan Pentingnya Stabilitas Harga dan Ketersediaan Pangan",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU1pBbDBCWEhEN21OaldkS2NUV1pLcC1ySHNFeWRiaG1KaGIyQUplMTNvMzAyVU1LaGROT185c0tEbFJGYzdYM2x1YWhiazhWWmVmdGlaT2F4X19rS0JKRl80ZFBsVy1tMi14SW9jLVRxNHFYSDBRcWZaU0pJajVOVXNzOUxkb0FGOUI5Y2Jwa2tLVFlVd3lCRFFyTU5tYUhqMzhHNjZfeExGZzV4QlphQlMxZkJCdThab1hDY0Ribw?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "IndonesiaPos.co.id",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T12:06:58+00:00"
-  },
-  {
    "judul": "Petani Diminta Ikuti Saran Waktu dan Pola Tanam",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTHdlTExJYmNjeEdnY2VTZ1NYZkdLUHVma2hHMlBFbFFmSWRrb0htclo0XzBfVU5NQm1qbnVhYlhxTV9KRFpVV0E1bnhpQkRFbWktRlRlTlhEa0pVTWlZeUhqLXNCSmp3SEZMbndBTEZ0SUpIY0Qzcm1FWEVSODQ4VlU1Z2hpcm1uaGQxaA?oc=5",
    "ringkasan": "",
@@ -1236,6 +1486,16 @@
    "waktu": "2026-12-17T12:01:44+00:00"
   },
   {
+   "judul": "Kemenag Miliki Potensi Besar Gerakkan Ekonomi Nasional",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1JCLTRmSU1ldUVtSzVKQ2oxV0JGZ283OEtjYXlfa1VMQlladGhSVk81bDlGSFNkLVF4akRzMER0TE1Xc1pyNjdiRFBjbGo4VzRTeGFLMmVVc3J2WVZpbjVTWW1Sa1NGb3c2ZjdDRVlvZmFiM0hOWTFiWW5TdHlOazVkbklhZjg0TG9mNnA0azA0V2pRbXpWa3paWQ?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Nasional - Media Pencerah Bangsa",
+   "tema": "politik",
+   "bahasa": "id",
+   "waktu": "2026-12-17T12:01:00+00:00"
+  },
+  {
    "judul": "DJP Kantongi Rp 1,4 Triliun dari Pajak Minimum Global",
    "link": "https://www.liputan6.com/bisnis/read/8356137/djp-kantongi-rp-14-triliun-dari-pajak-minimum-global",
    "ringkasan": "DJP mencatat penerimaan Global Minimum Tax 2026 sebesar Rp 1,4 triliun dari sekitar lima entitas, sementara puluhan wajib pajak lain masih dihitung.",
@@ -1244,16 +1504,6 @@
    "tema": "fiskal",
    "bahasa": "id",
    "waktu": "2026-12-17T12:00:43+00:00"
-  },
-  {
-   "judul": "Bupati Saipul dan Wabup Iwan Serahkan 100 Paket Alat Penangkapan Ikan kepada 10 KUB Nelayan di Pohuwato",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOGZ2ZUZHLVRiUDY1ZURxMGY3bzBLdTBZd0l0S1l1SURmSnh4VHlJMW5tb3ZCZzJ6dFR5NXhLUVExbDJLSUZPdEJfY3UwRmZwaWdSTkNfV2E3aG1HeWl5WGU1V24yTk9XbUJCdXhkX3N6dXF3Mm8wZlZaVkdRYm9EeWJ4WW9tM1Fqa29hUjV1VWstcDJSekxnRWVpTFNkUFo2eEVUZTlkd2cwbUs3d2dYVGtobjhESENCakpTN0k3VGNwSWZ6SDJzUUFwRUJqcVZxTm1CSkdBR3ZhazhldlhnbHVhSHdja3NFcldRUUg1UnVHejA?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Pemerintah Kabupaten Pohuwato",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T12:00:31+00:00"
   },
   {
    "judul": "BRI Multiguna Salurkan Kredit Rp217,19 Triliun dan Layani 1,3 Juta Debitur hingga September 2026",
@@ -1276,16 +1526,6 @@
    "waktu": "2026-12-17T11:59:26+00:00"
   },
   {
-   "judul": "Bappenas: Pandangan investor terhadap ekonomi RI relatif positif",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZkZhX2h6cDdPNHhHT01wNFRiZ1lQbXl2LW0zWXdBQy1wV2RHR2FKTXBQUHROY1NXX3lMM0dwUWJYR1NVUk9CeUhhMmUzT2pXaXRVN084VkdmNE1lSmNPQk9scmxTSllPOVVSUTRSeDJWOXp1QTRmX0hUWjhxemVGTDIydWp5REhtSFhXaUw5NnR1cFdsVHQ1cEhIQmhscGozRUhMZHFyY0QwREN4NWFzTDJtZWVEMjgydTVTcE1GOXpGTGlCRW1EYUQ0dTlRTm9oU0gzWnotcWlEb0QwQVR6OFZueTFhUEpuNkQyZDhraXgwbGdmaTJ2ZVR2YXloVmZCLTNJ0gGrAUFVX3lxTFA5akJHMkVkUFd3VDNOQmtFOFRlNFBZNjk0VFlJbFFFNDR2NHdvX2hMMFh5THAwSjNkYnI3dmFTNVNGZW1rbE9ESlJZM3JPZGNqMXZHZ21oZGdmTVBSQkRUdWtpMFJrNGVBdmpBRldnWFByOVFfQ1BUeXF6Q0drSnRMOGozYWRhdWJLaGxtdlJVMGlZWE1xcE82aUpJSmNtRUc1WE5iRXowS3ZjQQ?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "ANTARA News",
-   "tema": "pasar",
-   "bahasa": "id",
-   "waktu": "2026-12-17T11:58:12+00:00"
-  },
-  {
    "judul": "Selama Libur Nataru, Pergerakan Pesawat Bakal Sentuh 98 Ribu",
    "link": "https://www.liputan6.com/bisnis/read/8356131/selama-libur-nataru-pergerakan-pesawat-bakal-sentuh-98-ribu",
    "ringkasan": "AirNav Indonesia menyiapkan sejumlah langkah menghadapi libur Natal 2026 dan Tahun Baru 2027.",
@@ -1294,6 +1534,16 @@
    "tema": "makro",
    "bahasa": "id",
    "waktu": "2026-12-17T11:51:59+00:00"
+  },
+  {
+   "judul": "Foto : Cara Beli Buku LPEM FEB UI \"Tinjauan Kritis Ekonomi Indonesia 2026–2030\", Cek via Gramedia Halaman 1",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTEFSXzZRMkw3SGdiZ3BPMXhlaGFlQ05xZ183ZTVfVEI0N2ZlRWhlYXctd3J5aDhRMW5qOE1nRFpCTDNQV3RRSjUtc2NoVUNNTmFMQTEtMERNN2l2Y1M5dGNEY2toM0Utc0R6OHNGblMxb0R6WHFRNkUzMEVPbUcwS095Qm40Rkk5SGdCWW9IODJmS2RERnpwUlozZGE5Ym1ua21MQ0h2cTBZRDhyUUxvTWVCdUlBZkxQTlprckVzNjNsQzJScUROdUpuY2UwZmc?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Kompas.com",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T11:51:23+00:00"
   },
   {
    "judul": "Video: Setoran Pajak RI Kurang Rp 209 T - AS Larang Mobil China",
@@ -1314,16 +1564,6 @@
    "tema": "global",
    "bahasa": "id",
    "waktu": "2026-12-17T11:49:58+00:00"
-  },
-  {
-   "judul": "Dukung Program Asta Cita Presiden, Polsek Simpang Pematang Ajak Masyarakat Manfaatkan Pekarangan untuk Ketahanan Pangan",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPY3FDZHlHZnpPdGRpWHVxeERIeFpSTVVVdzlsRURfTFo2eHJkekl6S0NSWDBwQmRoazlVMWUyalBrX21UcVZ3dFFqVVMtVThhRHBIYVZ5dElZSVFkaS00ckMxVk40cEpOQ3lHWnBVYk1ITDNnRWlyR3JpVEIzQlB6di15RzQydmRyTXpURlBFQ0MwaXUwdTlwY2dmdDdiT2ZabDhiYjJTNWlVM3FxNEtzWlJfUmFJNmhTaXlEdVg0MkRlRXh1RXNSalBBYmFjSmdfeTJENEFJeEFUQW5sU2Y4QzR1TXJuTTFyOGZfNjhoNVRJLV9MV1VEdVRveGEtYnJweTVSdWJzRTh2dy1IdFE?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Website Resmi Polri",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T11:49:12+00:00"
   },
   {
    "judul": "Video: Strategi Dorong Ekonomi di Nataru - Perkuat Program MBG dan KDMP",
@@ -1466,24 +1706,14 @@
    "waktu": "2026-12-17T11:35:43+00:00"
   },
   {
-   "judul": "Komisi B Hadiri Penyerahan Sertifikat kepada Petani Eks Proyek PIR",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXVLbU5MX3N6TzJYS3BHTy0zUVRkUDhIVXJ5SEZuTUlXUGxCbDJmb1JOYVhnbUI5dW9QdTVvUVR6T3F6bVdkdkdJQXg2VXBCQTRod2hFWW1kb1UtZmU1R3UwdEhsRUl1Yy1Ocy1KRXp2U0lvMkh4MFpRaDFKVDB4NnJfMHgydFdwZlRjTzY4YWVja2xMZVV2QlNFaFFTNkN3S2xNUVhCVQ?oc=5",
+   "judul": "Danone Indonesia Sumbang Rp51,5 Triliun Bagi Ekonomi Nasional, Topang Lebih Dari 200 Ribu Lapangan Kerja",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR0FKNmh1T25FSFhYUUFROFNYSGcyZFlJLXc5eXJ1ZkxuTlpyNUhxMWRrSGRrTVZTSDNnSFdOQnphVFpYbDZvNnhUb200VG1nbTRzdXNDNmJGcElRSU5pZExZNzR1WnVqM2drMjkwcU5JNE1RRWNHalZxbDdDb05Ka3l4Qy01RVRPNnZ0dUZQaEowd2hQczBVcFoyd1VKSlhleHdkLWJmbENuZTNtRVFXNVdFaE42SW5lREFzSHJGc0RyM3hVVDJFXzY4RVJCelNF?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "Pemerintah Provinsi Jawa Tengah",
-   "tema": "pertanian",
+   "sumber": "detik suara rakyat",
+   "tema": "makro",
    "bahasa": "id",
-   "waktu": "2026-12-17T11:31:31+00:00"
-  },
-  {
-   "judul": "Bhabinkamtibmas Cek Ketahanan Pangan dan Kondisi Jalan Menuju Desa Bejabang di Desa Lanjak Deras",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVFBKLUo3X01PNTc0ekVsUnpyM3FpNVQ1X3lYQkd1akFUNkRCcUhWY1JyZkh0RERubHJKclZ1V0VPU0tXcGk5cjNlTnE0R194VGtiZ0o1YlhvQzZmM2dDN3QxWE1KZ1dVYmU0RlBWeWh6bWVRdUYzT3J3SEIybnlZVnJIZ2tBUQ?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "www.humaspolreskh.com",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T11:31:00+00:00"
+   "waktu": "2026-12-17T11:34:41+00:00"
   },
   {
    "judul": "Video: KKP Bidik Biodiversitas Laut Lepas Untuk Hilirisasi Industri",
@@ -1556,8 +1786,8 @@
    "waktu": "2026-12-17T11:15:22+00:00"
   },
   {
-   "judul": "Subsidi BBM Dibenahi, Benarkah Masa Depan Ekonomi Indonesia Lebih Baik? Halaman 1",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWFduaWt0RFRtaUdkMWh6YnNETEJaSzdFUERhdEFhVlA1eHBuWnpEZ1ZSZXdvNWt6XzhsbFpIM1ljdTJ5SDMzeUE0Z2htMmVRckkwTTlRalZpdkZ6VHd2TU0yai02ZE5Pa1drLXJnUWdMazBaUHRGbFFZLV8tZHRUMlhXN2tzRVhSdzJuQVNRZnJEeDIwVktoYmJ0WlBRaFI1TkR1TkxMYTE2Y3Nnd21sa1RfOUx0bjRaekxDTXN0VHNlaDdRMXZlSmVoQ0NoNm5I?oc=5",
+   "judul": "Subsidi BBM Dibenahi, Benarkah Masa Depan Ekonomi Indonesia Lebih Baik? Halaman all",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ2J3SWtCOVZCTmc2dW9BSjJYbkY0WmR5NEVSRmJYTnJNd2pVZm9zV2wyNmluTGdaUkd6VmtROF9LaEVROURvR2RfR0VmWUxEbTRyX2JwY2oxeFF6ak1XaWd6SUhqM2dKX3JrbTVaRDN5UDd1dEZ2YW9EYmNPOHRDaFhqSzhWbzNnZVdyYWZJV20wdEFlbnlSV25zTDZlYnlRYkcwWkViYlhjS0hRZUUtQ3BsMUZaeUE2bEtoZ2JTMlZ4aWdZQ3Y1eEhBb09IMTZpYlVFSnRnRmdQeU9V?oc=5",
    "ringkasan": "",
    "gambar": null,
    "sumber": "Kompasiana.com",
@@ -1616,16 +1846,6 @@
    "waktu": "2026-12-17T11:04:18+00:00"
   },
   {
-   "judul": "Dinas Pangan Sulbar Paparkan Kesiapan Hadapi Lonjakan Kebutuhan Pangan Jelang Nataru di TVRI",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFdCRF9OYzliYkt2Mkpaa09BY1BQbTNKWHI1VGdtc2h5dlZvU2RLNVBwcDZXejA0QnRxZnpXem9Eak1JX2w0YXdjUzBjOVZPVW1mN0dfd3ZKOU5LQUs4UEp5TWw3VS1PaU5QWk5hM1RwRTZQdzlLUy0yNEwzS2N1Q0s2RjVteTA4VG9BTnl4Wk1TSnJGemVTdlJja2J4R1piNW9YZkNGNXRaVVAxQWVmN3JFaVVRZTcwSUtDaE8tNA?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "sulbarprov.go.id",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T11:03:08+00:00"
-  },
-  {
    "judul": "Pemda Jangan Jadi Penonton, Komarudin Minta Dilibatkan dalam Kebijakan",
    "link": "https://www.cnnindonesia.com/ekonomi/20261217175108-532-1440147/pemda-jangan-jadi-penonton-komarudin-minta-dilibatkan-dalam-kebijakan",
    "ringkasan": "Asisten Setda Banten Komarudin minta pemda dilibatkan dalam kebijakan nasional, termasuk diskusi pentingnya otonomi daerah dan evaluasi hubungan pusat-daerah.",
@@ -1676,6 +1896,16 @@
    "waktu": "2026-12-17T11:00:00+00:00"
   },
   {
+   "judul": "BKP-BTR Dukung Naumatang Jadi Lumbung Pangan, Empat Komoditas Mulai Ditanam",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPckJDUWw1NTZzYTdfMDBuaDVkXzlGbE9fNVBBT082U0NTaEh4enYtLVlXREFodDdtOVRkbXVndGRnOUUzNHMwMXlEcTNpd0Q1cmp3UXZEeVFCeGVlOVc0eGtJako3a2NIRWVBcTlsMmpkeU1jbVY4TW5pajRTcnY0WDZnOUJfYVBmdGhxSktnQXJLdG8tNGlQRHBtMVVid0Y0RjZCMVVVcjRYQQ?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Maluku Post",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T10:59:22+00:00"
+  },
+  {
    "judul": "Suku Bunga Naik, IHSG dan Rupiah Kompak Anjlok",
    "link": "https://ekonomi.republika.co.id/berita/tq6ru1490/suku-bunga-naik-ihsg-dan-rupiah-kompak-anjlok",
    "ringkasan": "JAKARTA -- Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada Kamis (17/12/2026) sore ditutup melemah dipicu oleh tren kenaikan suku bunga acuan oleh bank-bank sentral di tingkat...",
@@ -1684,16 +1914,6 @@
    "tema": "pasar",
    "bahasa": "id",
    "waktu": "2026-12-17T10:58:49+00:00"
-  },
-  {
-   "judul": "Aceh Kaya Komoditas, Mengapa Industri Pengolahan Masih Lemah?",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVdtTXo1X2xTMXZaN2VMb0RjdGFNMGVRRS1adlBUXzBUMTJDTnJYbHg1TXpyRmZJdUNIQmhVUXlaMjN6b0ZCYjVSV1c2NGp4UFp5UjlqNFBNVEkzbXlBSExjYzBaRUJCekhBbQ?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Seputar Aceh",
-   "tema": "makro",
-   "bahasa": "id",
-   "waktu": "2026-12-17T10:58:00+00:00"
   },
   {
    "judul": "Kemenkum dorong Regulatory Impact Assesment tekan obesitas regulasi",
@@ -1756,6 +1976,16 @@
    "waktu": "2026-12-17T10:50:08+00:00"
   },
   {
+   "judul": "Wujudkan Aspirasi Masyarakat, DKPP Nunukan Salurkan Bantuan Pupuk NPK",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTV2bmdzbi1pdmp2NURYR1AyUzVkdDc0UWxMMzJDUkZLWV9fOGFUZmFvbmhPOGp6eFpaemhmam9tUzBOZDhHTEt6YU80S1ZXR0tFNS1OOGFfVWtnRWlXTm44bDJ6aTdvWlFmQ2dQNzV1SDlQQ2pFNVN5c1UzenZhM2w5VllDTW00SkFra3lQcnVqUlQ1V3lVZlR2dHNWS29ETmVNWVROeFM?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Berita Nunukan",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T10:48:19+00:00"
+  },
+  {
    "judul": "Breaking! BI Naikkan BI Rate jadi 6,25% di Desember 2026",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYjhhZjQxWUFJelg3cWVOUnd4X2xiTDFjbkEwNmRVbGVoa2FoQVFQQjJYWlpSQlBKTVJScmNhT1lubW50Rm50LXAzOUVxbE9IMjJxM3pmaTU3RnhtZ3FHOU15VWEtNHRpNnQ2NGtjVnhzaU5pa2dVbWVxbFVhUjBJR1BqbFhBSnZIa3hlUERDUnpvcGtUbHFILXNJSllDX0gwVjdFNmVhTQ?oc=5",
    "ringkasan": "",
@@ -1776,26 +2006,6 @@
    "waktu": "2026-12-17T10:45:23+00:00"
   },
   {
-   "judul": "DJP Klaim Coretax Dongkrak Pertumbuhan Penerimaan Pajak",
-   "link": "https://ekonomi.republika.co.id/berita/tq6r71370/djp-klaim-coretax-dongkrak-pertumbuhan-penerimaan-pajak",
-   "ringkasan": "JAKARTA -- Direktorat Jenderal Pajak (DJP) Kementerian Keuangan mengungkapkan implementasi sistem administrasi perpajakan baru, Coretax, mulai memberikan kontribusi terhadap pertumbuhan penerimaan pajak. Inisiasi sistem perpajakan tersebut antara lain tercermin...",
-   "gambar": "https://static.republika.co.id/uploads/images/detailnews/092472300-1770820575-830-556.jpg",
-   "sumber": "Republika Ekonomi",
-   "tema": "fiskal",
-   "bahasa": "id",
-   "waktu": "2026-12-17T10:45:01+00:00"
-  },
-  {
-   "judul": "Wujudkan Aspirasi Masyarakat, DKPP Nunukan Salurkan Bantuan Pupuk NPK",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTV2bmdzbi1pdmp2NURYR1AyUzVkdDc0UWxMMzJDUkZLWV9fOGFUZmFvbmhPOGp6eFpaemhmam9tUzBOZDhHTEt6YU80S1ZXR0tFNS1OOGFfVWtnRWlXTm44bDJ6aTdvWlFmQ2dQNzV1SDlQQ2pFNVN5c1UzenZhM2w5VllDTW00SkFra3lQcnVqUlQ1V3lVZlR2dHNWS29ETmVNWVROeFM?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Nunukan",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T10:43:40+00:00"
-  },
-  {
    "judul": "Karunia Textile Siapkan Stok dan Warna Lengkap Jelang Ramadan 2027",
    "link": "https://www.cnnindonesia.com/ekonomi/20261217173511-625-1440139/karunia-textile-siapkan-stok-warna-lengkap-jelang-ramadan-2027",
    "ringkasan": "Menjelang Ramadan 2027, pelaku industri fesyen bersiap menghadapi lonjakan permintaan. Karunia Textile siapkan stok kain beragam untuk mendukung produksi.",
@@ -1814,6 +2024,16 @@
    "tema": "pertanian",
    "bahasa": "id",
    "waktu": "2026-12-17T10:38:25+00:00"
+  },
+  {
+   "judul": "MGEI Dorong Sinergi Empat Pilar Perkuat Eksplorasi Nikel Nasional",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGkyaWFHeno5SnpORzZLN1pPTVA0RFpONkxfNDY1LVZKTHF5U0hRcnZLcUtYX3dpNVNuMThBZ1FjVmtMcFRmXzlXZU91OVllWDRBaVpoTTF5WXRfLWR6OXczamVhQlJnbXBMS0hqWlZqZTFCQnZFSGhENVZzOTNDNS1DVUFXTThaME93MF9RTlkwMEt2ZEZYeV9WVlNGMENCREE?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Media Nikel Indonesia",
+   "tema": "energi",
+   "bahasa": "id",
+   "waktu": "2026-12-17T10:35:24+00:00"
   },
   {
    "judul": "KSPEAN Wanam Jadi Motor Baru Swasembada Pangan dan Ekonomi Indonesia Timur",
@@ -1896,14 +2116,14 @@
    "waktu": "2026-12-17T10:30:21+00:00"
   },
   {
-   "judul": "BI Siapkan Rp360 Miliar, Kebutuhan Uang Tunai Papua Barat Daya Jelang Nataru Naik 25 Persen",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLWM3V3k2TGVOXzV2UGRka1U4TlBNaUtJNDFUeWdfd1JXdWVBQ05abGx5V0xFOHhiRXdyZENDZEFjNGY3WmZ6YUtfSGQtcmk4bW9PZzNiSElQNmdCVW81QUc3MlBKMm5pUTJmOC02YnIySXljX1RTS2NRNEZyQl9aNUNia3BDUWViZTctSG9YeW9yVlBpajhNRkoxeEplTjY3VzQ2MzJrYzhGOVQ1VGF0NTlR?oc=5",
+   "judul": "Cara Tukar Uang Baru di BI Jelang Nataru, Cek Syarat dan Langkahnya",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmVDZV9Wd2F6cGE5dE5UT2xLUlF3elhHTEVPLWowVnVMT1pzWWFMNDdaaW5ta3hnT3Z4MWZqS2Z1X1ZpRVo2VFIxSTEtY3FrMnVCNVM1bVdfT1JDRnNyUlRWa0tJeFJVYjRJdzJqWi1uREJSZkU0Q18zQzlEOUFNZmh1RXc4VTd0S0tBa3NEcjltVzFoV3Z5LTNUX1k4TXM1VXlzZEJVTVpjdEp6?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "MataPapua",
+   "sumber": "MetroTVNews.com",
    "tema": "makro",
    "bahasa": "id",
-   "waktu": "2026-12-17T10:28:00+00:00"
+   "waktu": "2026-12-17T10:27:50+00:00"
   },
   {
    "judul": "Penerimaan Pajak RI Tembus Rp2.000 T, Tertinggi Sejak 2015",
@@ -2024,16 +2244,6 @@
    "tema": "politik",
    "bahasa": "id",
    "waktu": "2026-12-17T10:08:46+00:00"
-  },
-  {
-   "judul": "Polres Kepahiang Dukung Ketahanan Pangan",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQXpQMDhiYzZiVFRxenhRQzhfTHgzdWZoNE04MFVWQURmRFd0V1lMQkVYTkU5a1Z1aG8wd25GM0VjM2xJVVlBcTV6YzJySk5ZRnFpcUN5RVBCME8zNlpaUFVFYnR0T1pkM0FsbkNsVFFiZzgtd1c3bU5wdW5jU0FQQQ?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Semarak Post",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T10:08:43+00:00"
   },
   {
    "judul": "BRI Rayakan HUT ke-131 lewat Blibli Bank Day, Diskon hingga Rp2 Juta",
@@ -2177,10 +2387,10 @@
   },
   {
    "judul": "Saham Big Banks Tertekan Usai BI Rate Naik",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NUFBLdWh4ZkxEZTYyd21oczR3bmtlMGlhYTV1Y0tndmFIemNob0tTWnVtNTBCSm9MbnRDYTFaMjloX0FIa0kxWlZfaWRvRDV2UEdLUGhRSWtGdUV5VEJWdnp4YXR0WlJPc3R2N0JWWmFHQzlIMmZCUklsMXdZZ0U?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNEZMNHYwQndERS10eTB1bWZxZGdQelZMdHFzNHRuclhuTkhlazZxZW9fYTQtS21nYWdRaURfS0ZmbmxHd0xTZkhrQUljMnZrNWhkWGlDVjJBVjV1cXZQbks1NjZaNVh1Rm1lcjJIWlNTYmhBN0Z1YktJZXJvTXNZZUhNMNIBfEFVX3lxTFB6dGN3b0t5RnFib3QyRS1VM3FPeVp3dk1nYjlNeDhaZUc1WFZHMHcweWtLVlRmbkk0amhzdTVzeXdKeTNONUlsWUlhMk1xSGNHeDFld0o3a3ZzWjB0YTlLSUx1YkFDMk9TUDJLVkoybjM0QTBKTmpSb04tQ04?oc=5",
    "ringkasan": "",
    "gambar": null,
-   "sumber": "TradingView",
+   "sumber": "kontan.co.id",
    "tema": "moneter",
    "bahasa": "id",
    "waktu": "2026-12-17T09:51:55+00:00"
@@ -2286,16 +2496,6 @@
    "waktu": "2026-12-17T09:43:00+00:00"
   },
   {
-   "judul": "Ekonom: Reformasi Pasar Modal Kunci Memulihkan Kepercayaan Investor kepada Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2lGc214ci1zVnN6MTkxNXpvdkJSVnRpM0JDLWROcU8yZEVOQ2hYT1AzVDl2bmhCVUp3LUNBR0F0d1BESDNrM3FudTNwZTBZT0V3QUFCMi15elY1VGRQY3M5QUlmdkJzMU5SOVdKZGN4T0JPT0llUFVNckFwQUNJWlBmT0F3Z3IzaHAyNDVpSGYyM2FVV2VvczBfWDZxWDlMQkk1c3owUGVNWUhXSGN6ektscXVodw?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Jakartamu.com",
-   "tema": "pasar",
-   "bahasa": "id",
-   "waktu": "2026-12-17T09:40:56+00:00"
-  },
-  {
    "judul": "Warga Serbu Lokasi Gerakan Pangan Murah Jelang Nataru",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFktbWduazBRdlgzM2hoV1VHVGlVdHFVQjB1TF80MlhlVnFNZlUzTmlvV1ZaU3R3SXNuSDhxZHVWLVN3dDg3SDMtM1BSNXlTaG52NEwweWpUa2xfNWhoLXZUU2FjTWRQXzNmNDNWOWNCVGlGdmdBa19YNU1hZm54NE9LUE5MOF85V21PZ1F3bEk4LVVwdi11WHp3?oc=5",
    "ringkasan": "",
@@ -2326,16 +2526,6 @@
    "waktu": "2026-12-17T09:35:00+00:00"
   },
   {
-   "judul": "Bulog salurkan 1 juta kilogram beras bantuan pangan di Kota Kediri",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVm5ZUHVnLVpCYzYwaHdDTUJqbHBIMVdOT2Z4aGZrR0F6Q1dsc0lPVmVmUVVxTlIycDVMN3RyNTl5bEZOblQ5TkN6bmZwTHg0TFU1b1VxRGxmR2pheElFSWdhTW80VmljaHA2M2Fvd05wZ3U1em5kTFByNklkRThTdTlqaDFtWDZQcUJNWXBYa21KUGpqZ1FQdHYtWnNERmJnMmJvVHREX2ZaOGZ3N21v0gG0AUFVX3lxTE9uWC15aWhHM0NPSXE4TnRjb2RHMUpNdzVpbExZejg2N2kzYWltNHVPd0xYZGk3ODlPYmM0cnNnWUhVTmM0My1DcHFseXNkdEhNcFhKOUM3RzFYaXBPb0duR2dJVFJmOTY2cDVZalp0Uzk1X3pEUjQ0RzZyVVJGV0NycWtIYzd1ZFBUbWZ5VkNZNURmTVEyZTI4MEFkblRVQUJ1WWI5N1BDVllNYnBCR0xJTUZOVA?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Antara News jatim",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T09:35:00+00:00"
-  },
-  {
    "judul": "Pemilu Pusat dan Daerah Pisah, DPD Minta Kaji Aturan UUD 1945 dan MK",
    "link": "https://www.cnnindonesia.com/ekonomi/20261217162626-532-1440100/pemilu-pusat-dan-daerah-pisah-dpd-minta-kaji-aturan-uud-1945-dan-mk",
    "ringkasan": "Wakil Ketua DPD RI Ade Yuliasih minta kajian konstitusi terkait pemisahan pemilu nasional dan daerah. Diskusi penting untuk masa jabatan dan dampak kebijakan.",
@@ -2344,6 +2534,16 @@
    "tema": "politik",
    "bahasa": "id",
    "waktu": "2026-12-17T09:34:40+00:00"
+  },
+  {
+   "judul": "27 Tahun Indonesia di G20: Apa Manfaatnya bagi Rakyat?",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTXhNazZ0SE9YM2RPN1o1Z3kwZTZOYUFvakhTV2FQTXJEOFRSbHowc0F1WlIyR2JZdF9NejBMakg0TjhzdzU4ZTRuMDNSZi15QnlDTlJsdTNsVjdyX2VHc0s1REs1dlFQSUx2UzdDWm4yd28yMzBVVVVNMzZkZVNESVQ2SmhJdHl3OWkw?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Suara Investor",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T09:32:35+00:00"
   },
   {
    "judul": "Jasa Marga Siapkan 4 Tol Fungsional hingga SPKLU Antisipasi Perjalanan Nataru",
@@ -2372,16 +2572,6 @@
    "gambar": "https://awsimages.detik.net.id/visual/2026/06/19/tanaman-kedelai-1781842737341_169.jpeg?w=1200&q=90",
    "sumber": "CNBC Indonesia",
    "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T09:25:00+00:00"
-  },
-  {
-   "judul": "Komitmen Fiskal Pemerintah Tahun 2027 untuk Maluku Utara yang Tumbuh Lebih Tinggi",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN2dHTWw0OEtZVlZOTk5vaGtDZkxNcEhYNFhBaVBSb3JkSTNpOG5KNjhTZTd5TTk4bS12dlI2ZUFQQmR2dlIta2l5MC1IMzFHX1MxVDNsYk1wOGdKYy1SaFZLa0RYZlhXeXBzM0tyZWV1TGg5LURyYVBZaXFOc0c3RDJJckVaMzVxQzAtWjhjaFkzRlhQQXVMN2k4M19EUW9JdEFHalZQU3NKdk8xb0Q2c3A1OERXQXFFbXR0ekhoZXJPbEZMS0FQVA?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "RRI.co.id",
-   "tema": "politik",
    "bahasa": "id",
    "waktu": "2026-12-17T09:25:00+00:00"
   },
@@ -2676,16 +2866,6 @@
    "waktu": "2026-12-17T08:55:38+00:00"
   },
   {
-   "judul": "Wamenhut Dorong Pengurus Baru APHI Percepatan Multiusaha Kehutanan",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1ZScy1TcnJvbTA4M21ueE5XQjl6WUxycVFUbmpGNHpUZDRvWGZFYXBrTFJuZjJycWRfNEd6dTRobjU3MUg5ZVRrTU12VXVQNDdFa3VOZGZReThEbGQxNjNGU2VwQzczQkZySHJzd25EYTN2VHNVWTNma3Q1bzRMaWFDazlMNVd5NFEyalZyZm9DTWJlR1VEdg?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Forest Insights Indonesia",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T08:55:06+00:00"
-  },
-  {
    "judul": "Pantun sebagai Kekuatan Budaya dan Ekonomi Indonesia Halaman 1",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeTVHdkVJZHo3V0hNRkVVT2xMUTdNQXc3QnN2UVkzWXNhc1lYaTQxRUFGMXJDeFY1OFp2NktjV2EzS1k0VVM5WmdqS0FCbjJJUjlIakxJLXpUUXRUWmdlUHZLeXd5SVBhcHNVMWVHR1FiLTJXb0JJQ3FaYnA3UlNjNVhZckFhb1NaWlFmOFNrZXVqWmVSSTRvQTVxRjhWcmkzZU0zOWxhdnAyME1CN0IzX2tB?oc=5",
    "ringkasan": "",
@@ -2777,7 +2957,7 @@
   },
   {
    "judul": "Bulog Sorong: Stok pangan cukup hingga tiga bulan ke depan",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3J3SWxZOXlJSzZBeS10VWsyQTZJeEJhOWxIbXNmcng5Nlcta1NDSEd3NzR1bWhYcjJXbndwSXJSTk02SXVYRmVVSzJpTnZkY1RnZzVWZ2tIdlhGdDJhdnY5UDlYeUM1RHJkcDNENk04YUJkeG9FaG1tVE96T3E0YndqR2RJV3MwQ1NIaUFUZmtXZENiTkYwRm1iU0RtZnZaemtfMVdsM3FKemJnb1HSAa4BQVVfeXFMT3dyd0lsWTl5SUs2QXktdFVrMkE2SXhCYTlsSG1zZnJ4OTZXLWtTQ0hHdzc0dW1oWHIyV253cElyUk5NNkl1WEZlVUsyaU52ZGNUZ2c1VmdrSHZYRnQyYXZ2OVA5WHlDNURyZHAzRDZNOGFCZHhvRWhtbVRPek9xNGJ3akdkSVdzMENTSGlBVGZrV2RDYk5GMEZtYlNEbWZ2WnprXzFXbDNxSnpiZ29R?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1FVd2l3WG9reEI3U0N2djA1Q0wyWHVyVHdWRU1KT1gtNEpmc3ZnQXVLZmJNb3ZRd3ZGN1c1dFJ3dXNDLWdzczJIYmp2TWJ1LWVzZjhVcnNiMjBIVVl2bUpaanhuNzNnMlMwVWVNU2FlQnljdDZRckpscGJQQy1lV0lUa253Rmp6SkxOckUzSzA4a2g1Mkx4VjV2VG9XcXhRa2dnaFB4NWbSAa4BQVVfeXFMT3dyd0lsWTl5SUs2QXktdFVrMkE2SXhCYTlsSG1zZnJ4OTZXLWtTQ0hHdzc0dW1oWHIyV253cElyUk5NNkl1WEZlVUsyaU52ZGNUZ2c1VmdrSHZYRnQyYXZ2OVA5WHlDNURyZHAzRDZNOGFCZHhvRWhtbVRPek9xNGJ3akdkSVdzMENTSGlBVGZrV2RDYk5GMEZtYlNEbWZ2WnprXzFXbDNxSnpiZ29R?oc=5",
    "ringkasan": "",
    "gambar": null,
    "sumber": "ANTARA News Papua Tengah",
@@ -2804,6 +2984,16 @@
    "tema": "politik",
    "bahasa": "id",
    "waktu": "2026-12-17T08:35:41+00:00"
+  },
+  {
+   "judul": "Komisi II DPRD Kalsel Minta Keamanan Dana Nasabah Dipastikan",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTA2QlFDdmFzZWlGLXc1OTJXSm9WRDZNTXZkMHp1TFJ3bEk4bDRJQ1hBVTZmSUVMSEY1RFBIM0hjTXlZWF9rdXN3OFY1d0g2ZWIzNzlRb0JMTW5zaWRmYW9rTXZwWUVMaHRxMXZ4a2pTcEV0Q2tCVmhRUEg0RXBBX1FKZWVITDQ?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Duta TV",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T08:35:17+00:00"
   },
   {
    "judul": "Memperkuat Aksi Kolektif untuk Transformasi Pasar yang Berdaya Saing Global",
@@ -3016,16 +3206,6 @@
    "waktu": "2026-12-17T08:00:00+00:00"
   },
   {
-   "judul": "Dampak BI Rate Naik Jadi 6,25%: dari KPR hingga Sektor Riil",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQW5iSmVqNGRBaWRSTjU3ejlXRUwzcDB3QWk3UXZqa2xocFFkbUhhdmkyTEZKWkx0MXlRVzVJNEtGZ2doYm5zNUxaNFhuUzBiaDN1OElaVVhBWi10bHRfRWNIVkVsS1d2aE5JRGNsUkZZbG41LVBmcElsOFVZZzRpRWh1Nmc?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Tirto.id",
-   "tema": "moneter",
-   "bahasa": "id",
-   "waktu": "2026-12-17T08:00:00+00:00"
-  },
-  {
    "judul": "Konsumsi Rumah Tangga Tumbuh 5,21%, Jadi Penopang Ekonomi Indonesia",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT2tRX21CVl9tczJ5VU9Qb2gyLU9RcHZ1TTNzV1N5UTUxc3BMamlBMUJ0MkI2WV9LSFhOcFBzUXgzRm9tRG5hbFVfTXQwalNGdjRvWTFJYU84OUhoTkdVWEVYMGhlcWYwUXRNQTFhVm9jVElTU242bkRWQ0I5Z2Z5blFkczlKSnFRVjJYNWItZ1VJUGVqeFlZSENRN2ZpczdPNFRMeUJ5R3N1MUE?oc=5",
    "ringkasan": "",
@@ -3216,16 +3396,6 @@
    "waktu": "2026-12-17T07:30:30+00:00"
   },
   {
-   "judul": "Sidak Harga Pangan Jelang Ramadhan, Pemkot Cilegon Ingin Pastikan Stok Aman dan Harga Terkendali",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUDdmd016bTUwN1N3NXdtcGVhSGtjZUh4T3Q5MEVfd2VyWmVaTjkyUkkyUmRIOTJXWWhNNnlkLW9NTWdEUWZNOWdlT2g5aWpLSHVxM0VuWjlfcjRtV2RjZWVrTlpRWS1Ud0kxYl9mNWZWRmw5X0xRakxiNXoyQjQ5VWRKVEpqUUhrMDBxZlZZWjg2T1pfdWR0UUhtS3RBbXdIczRJOU1JX0M3bHNrUy1mZlQwNG5NeV9fVkItVTBXSlBrOE9rSGVyNGJKS3pVMWlTREI5eGo1ZlktWm9iZ1NfVkxR?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T07:30:06+00:00"
-  },
-  {
    "judul": "Sidak Distributor, Wawali Pastikan Stok Pangan Aman Jelang Nataru",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWTRzNW05S2E0ZzhqUVd0MmpGOGNVNXZCODRyMmVuQ0pNeVVLU1JRWlpJelVsS1Nua0tSSEtvVjdFUFplUUhNY2NiOUZlb2NqLU03djc3X1ZOaVdpdEpmZXhSYldOYVdyZXJYdDdWSE5YMUVuM0tGY2xiRHQ0QUlzX3NzcHotcXQ0OWRWLVdB?oc=5",
    "ringkasan": "",
@@ -3296,16 +3466,6 @@
    "waktu": "2026-12-17T07:20:58+00:00"
   },
   {
-   "judul": "Pemkot Cilegon Gelar Gerakan Pangan Murah untuk Stabilkan Harga Jelang Idul Fitri",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUmExMmt2WmFGVVhuNEtDLVdZUTA2Y0xobGM5MVA5MjE3aWlhRlZzc29UQlFoRG14WmRiaHBDV0FPMy16WUQ1bGFVTXJhekQ5aG5COTdMY2pIcjJpMU1wZUtYWnFWcTh5VjhUemZkdVhrNlI0emh0SFBBRzExMUQtX0NxZjA4X0dpdmpSRHZ5alZrWHZRM3NOOUtrU2c1Z3ZKWXY0a3ktTnRXWV9iRTNlQjJEY0E3dTcwcDFpb0ZSMVpSeDR6UWhtWllzdUJldw?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T07:19:12+00:00"
-  },
-  {
    "judul": "AHY Ingatkan KAI Ancaman Banjir dan Longsor",
    "link": "https://www.liputan6.com/bisnis/read/8355823/ahy-ingatkan-kai-ancaman-banjir-dan-longsor",
    "ringkasan": "AHY mengingatkan potensi banjir dan longsor di jalur kereta seiring prediksi peningkatan curah hujan hingga Februari 2027.",
@@ -3334,16 +3494,6 @@
    "tema": "pasar",
    "bahasa": "id",
    "waktu": "2026-12-17T07:17:09+00:00"
-  },
-  {
-   "judul": "Disperindag Cilegon Pastikan Stok Aman, Harga Pangan Tak Melonjak Jelang Puasa",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZUxORmxINmwyLVVKbVNDYWlkUVZOY3VkYmtzNkg1akhCVUJOZWZmblpLV2l1ZkNseGthZm9HZWxDNnBCN3lRQ0R4VzQ3LXQ3OEVKdHJxV3pMNWt3dzhINFZuUkJlcDc0Q2dObmE0Sm1MOEtoTG50VFJRMGdVU3k2MkJvXzJTdDR1aFczdXk2ampSSEZBdEJuZTEtYmQ4LW5Qb3pYTnR5MXVraXQ1MnZXZ25EVnctcHpRMDg5eWd2UmhLbWtXNjN1YlZPSm5pQjNzYWc?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T07:15:33+00:00"
   },
   {
    "judul": "14 Juta Pekerja RI Bayar Pajak, Mayoritas Bergaji Rp5 Juta/Bulan",
@@ -3406,26 +3556,6 @@
    "waktu": "2026-12-17T07:05:00+00:00"
   },
   {
-   "judul": "Rapat Koordinasi Bantuan Sosial Pangan Bantuan Sembako Kota Cilegon tahun 2021.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSnRwYTV6Z1VuZExTQXRESVNDTFNWTFBMUjBtNE10SzZaNFNOa3dXNTdKV3VMc05uMl9DNlB6MG43N1FUOVA4bmdVa1JrSWtfb2JWd2dpR0NyODRnTGtvUGhrNjhaa1VBejdYWGR3YjVRcGNDSjlRS2JEWjRfREwwSUdDblNTNFcyeC1NaEVSWFV1alJQWmh3YVQ1QWlmQnl5WmNVVzhodllxb1Y2QkhIWS1qQUNNSHdBN2xwUkJCXzhoUkNRZnc?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T07:04:04+00:00"
-  },
-  {
-   "judul": "Warga Sumringah, Pasar Murah Diperluas, Setiap Kelurahan Kebagian Suplai Pangan Murah",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZFpRMURHMmI1MkhZMUQwRHR1SE1hc2prZkNPZE51MDdLMUg3Uy1KVmdSQ1hxT3Yyd2VKSnFEUjBnYzRGNGJmcWw1WHdzOUpLOG5iUmpzUE9SSnMycTgtQUFHV2dTSGx4QTBPaTVyRkljM1ZMaEF5b0pnelI2NXlReGRfOFZfM0pRTlhXR0twRHZzRUxvUEF0MUpIVGwwcmpWVUpXSkc5SFNURHlqSDBXbUlyZDNyV2VxblhGMVFidDl6a2NKdjNQR2cxcFBLd1dUM19j?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T07:03:05+00:00"
-  },
-  {
    "judul": "FOTO: Bertahan di Balik Wajah-wajah Kudus",
    "link": "https://www.cnnindonesia.com/ekonomi/20261216195644-94-1439722/foto-bertahan-di-balik-wajah-wajah-kudus",
    "ringkasan": "Para pekerja Algonz Collection di Tangerang Selatan, Banten membuat patung-patung rohani demi menjaga usaha yang berdiri sejak 1998 itu tetap bertahan.",
@@ -3461,16 +3591,6 @@
    "ringkasan": "Pengujian difokuskan pada sejumlah bahan berbahaya yang berpotensi disalahgunakan dalam produk pangan.",
    "gambar": "https://awsimages.detik.net.id/visual/2026/12/17/bpom-melakukan-pengujian-kandungan-zat-pada-sampel-produk-pangan-di-papaya-fesh-gallery-pondok-indah-jakarta-kamis-17122026-cn-1797484839131_169.jpeg?w=1200&q=90",
    "sumber": "CNBC Indonesia",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T06:55:00+00:00"
-  },
-  {
-   "judul": "Wali Kota Robinsar Komitmen Tingkatkan Kesejahteraan Petani Cilegon",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTklucTlHMThka0hUc1hvMDcxV2J0NlhpYzBOVFVXY0RfZk1jRkRiSXVTeW1ZLVpNMTgwRXBESzhIQjZja2xIXzNBUFZnVTdtb1FBZzJEQVpGdGdfR0V5WEotOGNKTGVSMDdwT2lkNjFkUmZZZmpEemxmc1RFRjh4eV9nc09IcXZ6NllLNm5aLVF2UFdpTVcxLXUydzlVc2xkRU1yd0RxLVRRcGxaTEdXOTV3S3dRaTR3QXRn?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
    "tema": "pertanian",
    "bahasa": "id",
    "waktu": "2026-12-17T06:55:00+00:00"
@@ -3576,8 +3696,8 @@
    "waktu": "2026-12-17T06:42:29+00:00"
   },
   {
-   "judul": "Dari 1998 hingga Pandemi: Pelajaran Mahal Krisis Ekonomi bagi Indonesia Halaman 1",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPREI3SDB2WmpENDRIU25jR0RuU3hoYUQyVVJEc0hvbS1zb25JNmJuRVZZdHB6Y3FzQUptT01RT05vQ1BVaVZZdFJWSWV0MXV2RFB3NDFULW1Ib0ZTYmZDa3RyQVJXZDN6V09scU5Ka3BVUlJ5UjJnR1VaM0FYQjJHa3hPeXgwU3BHN3paeEh4bko0Q0p6RW1RdHc1TktxRTFRbDBMaG1oa2ZibDI1QUl1NTZud3ItTVZVS1BUMmtJbEpqWFljTjZUQnBQQU5sdldCVlkzODdB?oc=5",
+   "judul": "Dari 1998 hingga Pandemi: Pelajaran Mahal Krisis Ekonomi bagi Indonesia Halaman all",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYncwT21fb3Y2NUwzR3pXRnZtZlpPVkVoWk5JZjVvcjZfMGtTSkFrZVdsaUx6Q1hDVFBoNXFBSnBPZ0Z4dUZWVUdSaE5pTFRENFBUaVI2ZzZwdi1JN1RZbzB6RXpRcGVmVHRhWFdCdTV6UlViMUU5UkU5M3A4RER0SFhxWlhOajFXeXVENTdEeFczSlBkcHhwQ0w0SzB1OVRMSzJBbUx3YjdERlA2TGRLZFlTU1paa2FqeXRhSjJNeDA1ZGNhT0xZLW5GdEFqTUlwRGJhWFZZNU00ZEJURmhERkFR?oc=5",
    "ringkasan": "",
    "gambar": null,
    "sumber": "Kompasiana.com",
@@ -3626,16 +3746,6 @@
    "waktu": "2026-12-17T06:36:41+00:00"
   },
   {
-   "judul": "Wakil Wali Kota Cilegon Ikuti Panen Raya dan Pengumuman Swasembada Pangan Bersama Presiden RI",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU1FtYUlDNmhhbHVlX2VtTlg4TmtYbWZ5OVRmLTZ2TnJWN0lzUm56RzRsTW9hVldfQk4tYjhyMEhpanNUc09pSFI4elNKOHNJUUpoa2l4dzFjcjJtZ3pxY296a1VNYzNaYkVVQmhvNXVBV0UzY3oyNW9Pb2htU2UyMjBMQURRNkVBRk9ZclBIaktVOVV5UzFET0NYZFNxalNOeVpQZ2dVMGNWMDV6UFRtNzJhZ3NfZi1GNmtRVnZiejFZS0ExOGRtT0t0LWZrNlZTa0YxVEM0ZUtHMEVyb0E?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T06:35:49+00:00"
-  },
-  {
    "judul": "Impor Nikel RI Hingga Oktober Naik 51,22%, Dikirim dari Filipina-AS",
    "link": "https://www.cnbcindonesia.com/news/20261217123813-4-795071/impor-nikel-ri-hingga-oktober-naik-5122-dikirim-dari-filipina-as",
    "ringkasan": "Impor bijih nikel Indonesia naik 51,22% hingga Oktober 2026, mencapai 18,8 juta ton. Filipina jadi pemasok utama, diikuti Kepulauan Solomon dan Tiongkok.",
@@ -3656,6 +3766,16 @@
    "waktu": "2026-12-17T06:34:13+00:00"
   },
   {
+   "judul": "Lewat Elektrifikasi Pertanian, PLN Bantu Petani Bunga Pasirlangu Tingkatkan Kualitas Produksi",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3BEb09jQlJmeTdkekNKQWhzX01Lb19rbVJ4QVJ2eEM5SElHOWhHX2d0TXc2WloxaExyemY0ZWlpUXRXckRTUkxCYjl0b0M2LVNPTmpFNmZibGRuZFF5ZnpOUzF6YzZsZTRMVlp6bnpIRWdGa0hYc0o3a2FFZjkyU0EwenBGOGtvcmUyTE1tRDhTUDk5b0tJY2dELTM0d2pJTWZsQzYxdzQyMlF3RUVuU1dYUkxkazJHQ000Zk5qTVRGUEEzLWpXeQ?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "suburjagat.co.id",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T06:33:03+00:00"
+  },
+  {
    "judul": "Dana Asing Keluar Rp225,3 Miliar, Asing Lepas 10 Saham Ini",
    "link": "https://www.cnbcindonesia.com/market/20261217132101-17-795090/dana-asing-keluar-rp2253-miliar-asing-lepas-10-saham-ini",
    "ringkasan": "IHSG turun 0,18% ke level 5.067,05 pada sesi I. Investor asing mencatatkan net sell Rp225,38 miliar, terutama pada saham perbankan.",
@@ -3664,16 +3784,6 @@
    "tema": "pasar",
    "bahasa": "id",
    "waktu": "2026-12-17T06:32:20+00:00"
-  },
-  {
-   "judul": "Panen Raya Serentak Bersama Presiden Prabowo, Wali Kota Robinsar Tampung Aspirasi Petani",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV2xvc1lQcXk1NzZzVTE2MEVwZ3Q4YXV1RGFmVGtHQzVBcFFCeHZ2TlIzc0dnLVctWTRNcXl5VDNPOFpIOHNOT0lkVExUeEhYN09HMWlpVUFKNFBHbjZ5WlFKUk03RzVaZWFzRXBtUHpTVXlyOU9qYUI2dkQ5M19qUVA1VGNES2tmRHN6WGQ1SGowbmRQdXJrYUd3RHByTHhlVDdxQW9POS1yUUdmejB0MS03ZHQ4Z2NGalNLdDZxVkhpYkJsbXZ2UXpaQ3VDU0dfZVVSVU80VQ?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T06:31:38+00:00"
   },
   {
    "judul": "Bahlil Sambangi Inpex ke Jepang, Minta Keputusan Investasi Rp364 T",
@@ -3694,16 +3804,6 @@
    "tema": "fiskal",
    "bahasa": "id",
    "waktu": "2026-12-17T06:30:25+00:00"
-  },
-  {
-   "judul": "Harga Pangan Dipantau Ketat hinga H+7 Lebaran, Disperindag Cilegon Jamin Tak Ada Lonjakan",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSG1rZk16elRRUGIzbnF6X05vRW40TWNkVG9SSkRHZ0pTVjd0R2Y0RjdRUjk0ZFRSUGpyc3A1SGNDQlhjYTVoQVJVeXdkYlhaSG1CV3RybWkyM2JUNVpIbVEzcVVMVXhvTmdMQUZVRHFxSFpYNlU2WF9pNDZtV2p5NVhPYXF5bmozUGRDSmFIS0lMVTRuTWxERjd1am1mNTBDX2llNklKb21mb2g1cG1TUlpfYTZFTksyLS1QMUM4M2U0ekVEQkRTZ1lJMHFVWUZGdEE2ZDJNY2Q?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T06:30:08+00:00"
   },
   {
    "judul": "BI Catat US$5,09 M Dana Asing Masuk RI hingga Desember 2026",
@@ -3746,16 +3846,6 @@
    "waktu": "2026-12-17T06:26:54+00:00"
   },
   {
-   "judul": "Jelang Penilaian Mandiri Kota Pangan Aman 2025, Pemkot Cilegon Dikunjungi BPOM Serang",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdXFZLS1CanU0WDFPTlBRVXVSbWx6X3hja1BtdDFCSjZuVmRBQUdOYjhvdmpvU0xjOWRvQkZ1VVF1dk5qN19xSVZUcnk4R3RUQlFrRE9sLXRtZmdNTUlJX0Nlc0ozaFlvLWUwaFl6VTcxbHNHNW52SkIySkpKYnZlQ0dod2F1YzNWM2hac0NUdC1xS2YzZGFCNFVkcjVzN1ZRbmdVNGY0UFdMcmpXNjBZRmVpbHZTX0lsNjVaZS1OOUY1MW1RMkhRZ2Q5TGt5RWtEUnBv?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T06:25:56+00:00"
-  },
-  {
    "judul": "Harga Emas 24 Karat 17 Desember 2026: Antam, Galeri24, hingga UBS Turun",
    "link": "https://www.liputan6.com/bisnis/read/8355790/harga-emas-24-karat-17-desember-2026-antam-galeri24-hingga-ubs-turun",
    "ringkasan": "Harga emas 24 karat hari ini 17 Desember 2026 turun. Antam Rp 2.458.000 per gram, Hartadinata Rp 2.280.000. Cek daftar lengkapnya.",
@@ -3774,6 +3864,16 @@
    "tema": "energi",
    "bahasa": "id",
    "waktu": "2026-12-17T06:25:00+00:00"
+  },
+  {
+   "judul": "Bank Kalsel Pastikan Dana Nasabah Tetap Aman dan Layanan Tetap Normal",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONGlzOEJHNkFhbTdwLXBEM1dvN01TVVdyMl93Wl9nUEU2NjJxczRjMW9mamdpVFhnYWpuaGNlQVY2bFJZMTVCMEJpRWxwWmVsREUxMGw0SFZMNDdPSk1Mcjh6X2QyRDF2QnVWdW56NTZnNFVydzFtQmYtbUlRaXZQa0RyaHAyeGplc1VEMXkwTGhyVW9Cd25GdGg2aVprd2NFOGJQQWxsQkZFZ1otb0hvYVQyRjVreXpWRFkwTnBPUdIBxAFBVV95cUxPcDZLR2lUb2YzVWZkSzlQWkktUy1aTm81V3l1aWJlSGFPdjlsZU0yNXRkZWdpNFdzS2pDV0h6ZS1uTmVCdU1EaXpqZnFKd3FIOW04dG93TGpGeEFGamhDcUlSYXVHM3hfdnBBb1J5RV9sdm5JRzFJWUNuUXNWVVpzX3NjcWlVSGZjdjdDUnpzeENuQ050bEc5ZW92RUFfNTNfbEFZenFrakJTV1Y5SWs0Vkt5dmlsX2J2Z0laSVplM2lBeGgy?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Metro7.co.id",
+   "tema": "makro",
+   "bahasa": "id",
+   "waktu": "2026-12-17T06:24:03+00:00"
   },
   {
    "judul": "JELANG NATAL 2026 DAN TAHUN BARU 2027, PENGENDALIAN HARGA DAN KETERSEDIAAN PANGAN DI BULELENG DIINTENSIFKAN | Dinas Perdagangan, Perindustrian dan Koperasi, Usaha Kecil dan Menengah",
@@ -3886,16 +3986,6 @@
    "waktu": "2026-12-17T06:04:07+00:00"
   },
   {
-   "judul": "Penyerahan 20 Truk Operasional Koperasi Desa Merah Putih, Dorong Distribusi Pangan dan Stabilitas Harga di Wilayah Cilegon :: Berita Cilegon",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOd0xQQUxYSjhPTUV1Njl3WDVObmRDUDItVXNxMVY0NTdjcUg0dWFjREhyd0N4YWRjNE1DVmJSRU5wR3dJRmhucENlbmJOTE5aT3F1alNEZzVrZVk1NnVMMjJwejlSMTFzbGJlTWRpWWtLVHQ2NWEtQW4zYS1DeVV2UkM3QVNZTGd3QmdXelZLSDAxTko3Q3N6c1M3YjljSjhHRzNrdThNUFlZaVJSYlFmb21KZm90VjhEUjk5Qmo2UVVHU0trcVFZSHJXbG81cnpyN1J3YXVRU2Mzd3l1d3JxbTVyUDNOX1hjREZUTVNfbkUzQU5nVHZobXZfWFpxUmdnQXlKaA?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T06:02:04+00:00"
-  },
-  {
    "judul": "Tok! Senat AS Sepakati RUU Larang Mobil China Masuk hingga 2042",
    "link": "https://www.cnbcindonesia.com/news/20261217124914-4-795077/tok-senat-as-sepakati-ruu-larang-mobil-china-masuk-hingga-2042",
    "ringkasan": "Senat AS menyetujui RUU yang melarang produsen mobil China beroperasi hingga 2042. Kebijakan ini bertujuan melindungi industri otomotif domestik.",
@@ -3904,16 +3994,6 @@
    "tema": "politik",
    "bahasa": "id",
    "waktu": "2026-12-17T06:00:00+00:00"
-  },
-  {
-   "judul": "Pemkot Cilegon Gandeng Pemkab Lebak, Perkuat Pasokan Beras dan Ketahanan Pangan",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN3NiaHBfVkNHZ1ltS1pNT1pLWU50d04zOFJxNDZhLTAwekdNd1VrWHEzcXpPN19NY0xsdmZUUG10Q0RrRkFWOVNSV2c5cFh5bms0bEprSWhjdXFVZThlWEQyUTRhaUNYQVRLVXRQR19TQjBrVk1ra3BqeHV3dXBPbEZ5bXN4S0RqbkNyd3ZGcjlqamJkbHpYLVJ1bjROdjRqOTlVTUFJc2tkWjlnRXhIVEY2VFN2Z2lxS3lTLXBhNkNaV1pWUDBFaHRTNTNJZw?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Berita Cilegon",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T05:58:05+00:00"
   },
   {
    "judul": "Nobar Avengers Pakai BRI Kartu Kredit, Promo Buy 2 Get 1 Cinema XXI",
@@ -4006,6 +4086,16 @@
    "waktu": "2026-12-17T05:40:00+00:00"
   },
   {
+   "judul": "Mayoritas Petani Padi Indonesia Tidak Terdampak Perubahan Iklim pada 2025",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdlJobVFqek5VaGgwRV9zVHRhaUYxMnJ3Qnh3Snd3cWJmbVBrQW5ac0d1blJobzlKZ2lfYWlLcVBkSUFQaUZGek9IWkM1bFlZMjM1MDF0TGNpaXV1VGZrbjZ5SjNfSTRZYmdLOE9wWEkzaUxjQmxVaDI4cGktT21pWU0yWE5kNzloNmVUTDVabVJKMVRkdE93R3JjaTlFZzVyTmxMd0RLS0VvaDJvd0FvNFV5ZVY5czIzVEpaR0J4Qms2bXJLQTBEUlpNZEtIMnJMR1lXSjFCTEcwZw?oc=5",
+   "ringkasan": "",
+   "gambar": null,
+   "sumber": "Databoks",
+   "tema": "pertanian",
+   "bahasa": "id",
+   "waktu": "2026-12-17T05:39:02+00:00"
+  },
+  {
    "judul": "Jangan Panik Kuota Habis, Isi Pulsa Hemat Pakai Allo Bank PayLater",
    "link": "https://www.cnnindonesia.com/ekonomi/20261217123621-625-1439974/jangan-panik-kuota-habis-isi-pulsa-hemat-pakai-allo-bank-paylater",
    "ringkasan": "Menggunakan Allo Bank Paylater, pengguna bisa membeli pulsa dengan potongan harga lima persen setiap hari tanpa batas.",
@@ -4014,96 +4104,6 @@
    "tema": "makro",
    "bahasa": "id",
    "waktu": "2026-12-17T05:37:54+00:00"
-  },
-  {
-   "judul": "Pemanfaatan APBN untuk mengatasi kemiskinan: kebijakan dan realisasinya.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ2NlVVZuRDF6ZkpETGtZS3RjZkdadV9XMHBXVjdpWC02ZHdPRkNVZHYwVVFYSjQ1YTZlUGpmYWlBclBXLVBCVmZ0alJMYUZWck1MenVZWFRBUHo5bnprVHp1Vm1IbGdXOTJFWDlTWkYzb05wZEpCdXFsSU11YmRPcXhRTmY1a1ZkdU0yckR3M1I0WGRFeVYwUGdrT1JnWDFfYkdJejh4eGZKeXBhRk1hRFRnXzZzS0RLNjRxQ1VHamZFNVhQOXV0NTNQVFozbHI1b01VMlhWOFI?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Kompasiana.com",
-   "tema": "politik",
-   "bahasa": "id",
-   "waktu": "2026-12-17T05:33:59+00:00"
-  },
-  {
-   "judul": "KAI Commuter Bocorkan Alasan Kembali Impor KRL Baru dari China",
-   "link": "https://www.cnnindonesia.com/ekonomi/20261217121325-92-1439965/kai-commuter-bocorkan-alasan-kembali-impor-krl-baru-dari-china",
-   "ringkasan": "KAI Commuter mengungkap alasan kembali mengimpor KRL dari China. Sebanyak 8 rangkaian KRL buatan CRRC Qingdao Sifang Co datang bertahap mulai 2027.",
-   "gambar": "https://akcdn.detik.net.id/visual/2025/02/02/krl-perdana-dari-china-udh-tiba-di-priok_169.jpeg?w=360&q=90",
-   "sumber": "CNN Indonesia",
-   "tema": "global",
-   "bahasa": "id",
-   "waktu": "2026-12-17T05:33:26+00:00"
-  },
-  {
-   "judul": "BPS: Impor Bijih Nikel RI Capai 18,85 Juta Ton per Oktober 2026",
-   "link": "https://www.cnbcindonesia.com/news/20261217111611-4-795023/bps-impor-bijih-nikel-ri-capai-1885-juta-ton-per-oktober-2026",
-   "ringkasan": "Impor bijih nikel Indonesia mencapai 18,85 juta ton hingga Oktober 2026, dengan Filipina sebagai pemasok utama. Kebutuhan diperkirakan meningkat pada 2027.",
-   "gambar": "https://awsimages.detik.net.id/visual/2025/06/12/area-penambangan-biji-nikel-pt-vale-indonesia-persero-tbk-inco-area-hasan-koro-tempat-stock-pile-limonite-igp-sorowako-limonit-1749726174680_169.jpeg?w=1200&q=90",
-   "sumber": "CNBC Indonesia",
-   "tema": "makro",
-   "bahasa": "id",
-   "waktu": "2026-12-17T05:30:52+00:00"
-  },
-  {
-   "judul": "LPEM UI Soroti MBG dan Koperasi Merah Putih, Ruang Fiskal Daerah Kian Terbatas",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUk9FY3d1dnZDS0d6TUt6UW5aNEs3blRhTWNkYTdYU0YxRFhmc2xTazl1TF9GaVBFYnhDeWs0RDF2RnhYZEhveVRSZ3Vsckg4NzR5MGNEQjhXdzhWNmo0c2dFWG9uRGd4c1RWVGF3T0s5WlNWSW82SnRZekM3dkVpZHlGb29FSHNTdllBX2p3cFgtRUc0V0NjR3Rha21sNllPSWxyMUtKZnE?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Telusur.co.id",
-   "tema": "politik",
-   "bahasa": "id",
-   "waktu": "2026-12-17T05:30:22+00:00"
-  },
-  {
-   "judul": "Video: Anggaran Pendidikan 2027 Tembus Rp823 T, Naik 7,14%",
-   "link": "https://www.cnbcindonesia.com/news/20261217105039-8-795014/video-anggaran-pendidikan-2027-tembus-rp823-t-naik-714",
-   "ringkasan": "Anggaran Pendidikan 2027 Tembus Rp823 T, Naik 7,14%",
-   "gambar": "https://awsimages.detik.net.id/visual/2026/12/17/anggaran-pendidikan-2027-tembus-rp823-t-naik-714-1797482962515_169.png?w=1200&q=90",
-   "sumber": "CNBC Indonesia",
-   "tema": "fiskal",
-   "bahasa": "id",
-   "waktu": "2026-12-17T05:30:16+00:00"
-  },
-  {
-   "judul": "Pergantian Pimpinan LPEM FEB UI Jadi Sorotan, Kinerja APBN dan Pembenahan MBG Perlu Dilihat Berbasis Data",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZmxocGFsc0EwUEVUSjJQczZNMXZVUXNPTFlSZGlwTlVYTUhYeFN2WEJjb2lrNUpEVlo3VW1kTFJ4YnVPN3hsdjJZcV9wTHEycUF3MjNDeXR3cW1WR0R5R09Ed1d5ZkVZUzUzeDVsUzJiQkN2N3hfZ2RxYThMMm5BaVBvV0JCVlVJWVBUYks0dGFPVm9TVUNjOWhUMnBYelR6akpTTElxU2dnQ2k2VVBOckMwZklGbk5YcGFJUGJWWGw5dWJ3ZXdr?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "haksuara.co.id",
-   "tema": "politik",
-   "bahasa": "id",
-   "waktu": "2026-12-17T05:28:58+00:00"
-  },
-  {
-   "judul": "HUT ke-131, BRI Tebar Promo Bunga KPR 1,31% dan Reward Hingga Rp15 Juta",
-   "link": "https://www.cnbcindonesia.com/news/20261217121721-4-795057/hut-ke-131-bri-tebar-promo-bunga-kpr-131-reward-hingga-rp15-juta",
-   "ringkasan": "BRI menawarkan promo KPR spesial HUT ke-131 dengan suku bunga mulai 1,31% dan bebas biaya administrasi. Dapatkan reward hingga Rp15 juta untuk hunian baru.",
-   "gambar": "https://awsimages.detik.net.id/visual/2026/12/17/bri-1797484758147_169.png?w=1200&q=90",
-   "sumber": "CNBC Indonesia",
-   "tema": "moneter",
-   "bahasa": "id",
-   "waktu": "2026-12-17T05:28:44+00:00"
-  },
-  {
-   "judul": "Setoran Pajak Rp2.148,48 T per 15 Desember 2026, 91,13% dari Target",
-   "link": "https://www.cnbcindonesia.com/news/20261217122532-4-795059/setoran-pajak-rp214848-t-per-15-desember-2026-9113-dari-target",
-   "ringkasan": "Setoran pajak mencapai Rp2.148,48 triliun, 91,13% dari target APBN 2026 hingga 15 Desember.",
-   "gambar": "https://awsimages.detik.net.id/visual/2026/12/17/dirjen-pajak-bimo-wijayanto-cnbc-indonesiadovana-hosiana-1797483427777_169.jpeg?w=1200&q=90",
-   "sumber": "CNBC Indonesia",
-   "tema": "fiskal",
-   "bahasa": "id",
-   "waktu": "2026-12-17T05:28:03+00:00"
-  },
-  {
-   "judul": "Upaya Tekan Inflasi dan Perkuat Ketahanan Pangan, Ketua TP PKK Ny. Antari Jaya Negara Pimpin Panen Cabai Varietas Sangkuriang di Subak Lungatad",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNlhiTW9NUjRBQ0NHTFRHZ2d0TXdIQ2d4Q3dzVmpLazE2YVVfTDZsUzFfWEdZQmtOelZRX1JVSTNrUWRieW12R2k0OXpWYzhsMVNRMFB4cmllRTV5amw5VHh2enRpM0IzUFdHU3NNcnZzenF2dVFqQUxieW9ZMm9jdFI5ZFdxcm5aMi13dnVXNHdrbmdHdkxRRENoZy1oeGYwNjAzSFFTbzVBcDRjNVhQa2tPbm1ZNXV3TFRYNUdmekplSW5ndUpsMDlGUHgwdGV6OVRncFlPVlhpcmNST3pwdkhCSWRxZlJLWGY1T0wtQW94NlFidm1qajExTHVjTmFYVlZYLTBJT1E1UVVISUdF?oc=5",
-   "ringkasan": "",
-   "gambar": null,
-   "sumber": "Pemerintah Kota Denpasar",
-   "tema": "pertanian",
-   "bahasa": "id",
-   "waktu": "2026-12-17T05:23:12+00:00"
   }
  ]
 }
